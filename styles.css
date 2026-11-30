@@ -156,7 +156,46 @@ button {
 .series-nav {
   border-top: 1.5px solid var(--ink);
   border-bottom: 1px solid var(--rule);
-  padding: 10px 0;
+  padding: 10px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.series-nav__primary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.series-view-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.series-expand-btn {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.series-expand-btn .expand-chevron {
+  transition: transform 0.16s ease;
+}
+
+.series-nav.is-expanded .series-expand-btn .expand-chevron {
+  transform: rotate(180deg);
 }
 
 .series-nav__list {
@@ -164,22 +203,32 @@ button {
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 6px 10px;
+  gap: 7px 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--rule);
 }
 
 .series-nav-btn {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  border: 0;
+  gap: 6px;
+  border: 1px solid transparent;
   background: transparent;
-  padding: 6px 11px;
+  padding: 5px 11px;
   border-radius: 4px;
   font-size: 13.5px;
   font-weight: 600;
   color: var(--ink-2);
   cursor: pointer;
-  transition: background-color 0.14s ease, color 0.14s ease;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.series-nav__list .series-nav-btn {
+  border-color: var(--rule);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 13px;
 }
 
 .series-nav-btn:hover {
@@ -187,13 +236,19 @@ button {
   color: var(--ink);
 }
 
+.series-nav__list .series-nav-btn:hover {
+  border-color: var(--rule-strong);
+}
+
 .series-nav-btn.is-active {
   background: var(--ink);
+  border-color: var(--ink);
   color: var(--surface);
 }
 
 .series-nav-btn[class*="theme-"].is-active {
   background: var(--s-ink);
+  border-color: var(--s-ink);
   color: #fff;
 }
 
@@ -1241,7 +1296,12 @@ button {
   }
 
   .series-nav {
-    padding: 8px 0;
+    padding: 8px 0 10px;
+    gap: 8px;
+  }
+
+  .series-expand-btn {
+    display: inline-flex;
   }
 
   .series-nav__list {
@@ -1251,18 +1311,36 @@ button {
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     gap: 6px;
-    padding-bottom: 2px;
+    padding: 8px 2px 2px;
   }
 
   .series-nav__list::-webkit-scrollbar {
     display: none;
   }
 
+  .series-nav.is-expanded .series-nav__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-x: visible;
+    gap: 6px;
+  }
+
   .series-nav-btn {
     flex-shrink: 0;
     white-space: nowrap;
-    padding: 6px 10px;
-    font-size: 13px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+  }
+
+  .series-nav.is-expanded .series-nav__list .series-nav-btn {
+    width: 100%;
+    justify-content: flex-start;
+    border-radius: 6px;
+    padding: 7px 10px;
+  }
+
+  .series-nav.is-expanded .series-nav__list .series-count {
+    margin-left: auto;
   }
 
   .hero-spread {

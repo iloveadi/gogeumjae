@@ -50,8 +50,15 @@
         </button>
       </div>
 
-      <!-- 6개 연재 네비게이션 바 -->
-      <nav class="series-nav" aria-label="연재 블로그 목차">
+      <!-- 연재 네비게이션 바 -->
+      <nav id="seriesNav" class="series-nav" aria-label="연재 블로그 목차">
+        <div class="series-nav__primary">
+          <div id="seriesViewTabs" class="series-view-tabs"></div>
+          <button id="toggleAllSeriesBtn" class="series-expand-btn" type="button" aria-expanded="false">
+            <span>서재 목차</span>
+            <span class="expand-chevron" aria-hidden="true">▾</span>
+          </button>
+        </div>
         <div id="seriesNavList" class="series-nav__list"></div>
       </nav>
 

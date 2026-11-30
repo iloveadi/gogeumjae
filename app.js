@@ -94,6 +94,9 @@ const state = {
 const els = {
   todayDate: document.getElementById("todayDate"),
   totalIssueText: document.getElementById("totalIssueText"),
+  seriesNav: document.getElementById("seriesNav"),
+  seriesViewTabs: document.getElementById("seriesViewTabs"),
+  toggleAllSeriesBtn: document.getElementById("toggleAllSeriesBtn"),
   seriesNavList: document.getElementById("seriesNavList"),
   searchDrawer: document.getElementById("searchDrawer"),
   toggleSearchBtn: document.getElementById("toggleSearchBtn"),
@@ -346,23 +349,22 @@ async function loadAllFeeds() {
 }
 
 function renderSeriesNav() {
-  const items = [
-    `<button class="series-nav-btn ${state.filterBlog === "all" ? "is-active" : ""}" data-filter="all" type="button">오늘의 호</button>`,
-    `<button class="series-nav-btn ${state.filterBlog === "latest" ? "is-active" : ""}" data-filter="latest" type="button">최신 전체 <span class="series-count">${state.posts.length}</span></button>`,
-    ...BLOGS.map((blog) => {
-      const count = state.posts.filter((p) => p.blogId === blog.id).length;
-      const active = state.filterBlog === blog.id;
-      return `
-        <button class="series-nav-btn theme-${blog.id} ${active ? "is-active" : ""}" data-filter="${blog.id}" type="button">
-          <span class="series-dot"></span>
-          <span>${escapeHtml(blog.name)}</span>
-          <span class="series-count">${count}</span>
-        </button>
-      `;
-    }),
-  ];
+  els.seriesViewTabs.innerHTML = `
+    <button class="series-nav-btn ${state.filterBlog === "all" ? "is-active" : ""}" data-filter="all" type="button">오늘의 호</button>
+    <button class="series-nav-btn ${state.filterBlog === "latest" ? "is-active" : ""}" data-filter="latest" type="button">최신 전체 <span class="series-count">${state.posts.length}</span></button>
+  `;
 
-  els.seriesNavList.innerHTML = items.join("");
+  els.seriesNavList.innerHTML = BLOGS.map((blog) => {
+    const count = state.posts.filter((p) => p.blogId === blog.id).length;
+    const active = state.filterBlog === blog.id;
+    return `
+      <button class="series-nav-btn theme-${blog.id} ${active ? "is-active" : ""}" data-filter="${blog.id}" type="button">
+        <span class="series-dot"></span>
+        <span>${escapeHtml(blog.name)}</span>
+        <span class="series-count">${count}</span>
+      </button>
+    `;
+  }).join("");
 }
 
 function renderTagBar() {
@@ -727,13 +729,18 @@ els.homeLogoBtn.addEventListener("click", () => {
   renderMain();
 });
 
-els.seriesNavList.addEventListener("click", (e) => {
+els.seriesNav.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-filter]");
   if (!btn) return;
   state.filterBlog = btn.dataset.filter;
   state.activeTag = "";
   renderSeriesNav();
   renderMain();
+});
+
+els.toggleAllSeriesBtn.addEventListener("click", () => {
+  const expanded = els.seriesNav.classList.toggle("is-expanded");
+  els.toggleAllSeriesBtn.setAttribute("aria-expanded", String(expanded));
 });
 
 els.toggleSearchBtn.addEventListener("click", () => {
