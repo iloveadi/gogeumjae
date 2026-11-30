@@ -8,7 +8,7 @@
   --rule: #ddd5c5;
   --rule-strong: #bdb29d;
 
-  /* 6종 연재 고유 색 */
+  /* 연재별 고유 색 */
   --hanjeom-ink: #1b4958;
   --hanjeom-soft: #e9f1f3;
   --samhan-ink: #8e2f29;
@@ -21,6 +21,12 @@
   --jido-soft: #ebeff6;
   --butkkeut-ink: #6a3858;
   --butkkeut-soft: #f4ecf1;
+  --yakbang-ink: #3c623d;
+  --yakbang-soft: #ebf2ea;
+  --stone-ink: #46505a;
+  --stone-soft: #eef0f2;
+  --bueok-ink: #8a4b25;
+  --bueok-soft: #f6ede6;
 
   --serif: "Noto Serif KR", Georgia, serif;
   --sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -32,6 +38,9 @@
 .theme-saryo { --s-ink: var(--saryo-ink); --s-soft: var(--saryo-soft); }
 .theme-jido { --s-ink: var(--jido-ink); --s-soft: var(--jido-soft); }
 .theme-butkkeut { --s-ink: var(--butkkeut-ink); --s-soft: var(--butkkeut-soft); }
+.theme-yakbang { --s-ink: var(--yakbang-ink); --s-soft: var(--yakbang-soft); }
+.theme-stone { --s-ink: var(--stone-ink); --s-soft: var(--stone-soft); }
+.theme-bueok { --s-ink: var(--bueok-ink); --s-soft: var(--bueok-soft); }
 
 * {
   box-sizing: border-box;

@@ -50,6 +50,30 @@ const BLOGS = [
           url: "https://butkkeut-anbu.blogspot.com/",
             feedBase: "https://butkkeut-anbu.blogspot.com/feeds/posts/default",
   },
+{
+  id: "yakbang",
+    name: "약방의 오래된 기록",
+      shortLabel: "의서 · 본초",
+        tagline: "조선과 근대의 의서·문집 속에서 계절마다 몸을 돌보던 양생과 약방의 기록",
+          url: "https://yakbang-records.blogspot.com/",
+            feedBase: "https://yakbang-records.blogspot.com/feeds/posts/default",
+  },
+{
+  id: "stone",
+    name: "돌에 새긴 문장",
+      shortLabel: "금석문 · 현판",
+        tagline: "옛 비석과 금석문, 고택의 현판과 주련에 새겨진 한문과 사람의 이야기",
+          url: "https://stone-sentences.blogspot.com/",
+            feedBase: "https://stone-sentences.blogspot.com/feeds/posts/default",
+  },
+{
+  id: "bueok",
+    name: "부엌의 오래된 기록",
+      shortLabel: "고조리서 · 식문화",
+        tagline: "고조리서와 농서·문집 속에서 한 끼의 음식과 부엌 살림이 남긴 기록",
+          url: "https://bueok-records.blogspot.com/",
+            feedBase: "https://bueok-records.blogspot.com/feeds/posts/default",
+  },
 ];
 
 const state = {
