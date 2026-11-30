@@ -96,8 +96,7 @@ const els = {
   totalIssueText: document.getElementById("totalIssueText"),
   seriesNav: document.getElementById("seriesNav"),
   seriesViewTabs: document.getElementById("seriesViewTabs"),
-  toggleAllSeriesBtn: document.getElementById("toggleAllSeriesBtn"),
-  seriesNavList: document.getElementById("seriesNavList"),
+  seriesSelect: document.getElementById("seriesSelect"),
   searchDrawer: document.getElementById("searchDrawer"),
   toggleSearchBtn: document.getElementById("toggleSearchBtn"),
   searchInput: document.getElementById("searchInput"),
@@ -354,17 +353,19 @@ function renderSeriesNav() {
     <button class="series-nav-btn ${state.filterBlog === "latest" ? "is-active" : ""}" data-filter="latest" type="button">최신 전체 <span class="series-count">${state.posts.length}</span></button>
   `;
 
-  els.seriesNavList.innerHTML = BLOGS.map((blog) => {
-    const count = state.posts.filter((p) => p.blogId === blog.id).length;
-    const active = state.filterBlog === blog.id;
-    return `
-      <button class="series-nav-btn theme-${blog.id} ${active ? "is-active" : ""}" data-filter="${blog.id}" type="button">
-        <span class="series-dot"></span>
-        <span>${escapeHtml(blog.name)}</span>
-        <span class="series-count">${count}</span>
-      </button>
-    `;
-  }).join("");
+  const selectedBlog = BLOGS.find((b) => b.id === state.filterBlog);
+  els.seriesSelect.className = selectedBlog
+    ? `series-select theme-${selectedBlog.id}`
+    : "series-select";
+
+  els.seriesSelect.innerHTML = [
+    `<option value="">서재별 보기 (${BLOGS.length})</option>`,
+    ...BLOGS.map((blog) => {
+      const count = state.posts.filter((p) => p.blogId === blog.id).length;
+      const selected = state.filterBlog === blog.id ? "selected" : "";
+      return `<option value="${blog.id}" ${selected}>${escapeHtml(blog.name)} (${count})</option>`;
+    }),
+  ].join("");
 }
 
 function renderTagBar() {
@@ -729,7 +730,7 @@ els.homeLogoBtn.addEventListener("click", () => {
   renderMain();
 });
 
-els.seriesNav.addEventListener("click", (e) => {
+els.seriesViewTabs.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-filter]");
   if (!btn) return;
   state.filterBlog = btn.dataset.filter;
@@ -738,9 +739,11 @@ els.seriesNav.addEventListener("click", (e) => {
   renderMain();
 });
 
-els.toggleAllSeriesBtn.addEventListener("click", () => {
-  const expanded = els.seriesNav.classList.toggle("is-expanded");
-  els.toggleAllSeriesBtn.setAttribute("aria-expanded", String(expanded));
+els.seriesSelect.addEventListener("change", (e) => {
+  state.filterBlog = e.target.value || "all";
+  state.activeTag = "";
+  renderSeriesNav();
+  renderMain();
 });
 
 els.toggleSearchBtn.addEventListener("click", () => {
