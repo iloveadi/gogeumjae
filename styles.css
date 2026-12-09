@@ -409,6 +409,218 @@ button {
 }
 
 /* =========================================
+   AUTO CURATION SECTION (posts.json)
+   ========================================= */
+.curation-section {
+  margin-bottom: 38px;
+  padding-bottom: 34px;
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.curation-section[hidden] {
+  display: none;
+}
+
+.curation-spotlight {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--s-ink, var(--ink));
+  border-radius: 6px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.curation-spotlight__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.curation-label-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.curation-kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.curation-date-chip {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.curation-spotlight__title {
+  font-size: clamp(20px, 2.2vw, 25px);
+  line-height: 1.38;
+  margin-bottom: 8px;
+}
+
+.curation-spotlight__excerpt {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-2);
+  line-height: 1.7;
+  max-width: 76ch;
+}
+
+.curation-spotlight__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.curation-read-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--s-ink, var(--ink));
+  background: var(--s-ink, var(--ink));
+  color: #fff;
+  border-radius: 4px;
+  padding: 8px 15px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.14s ease;
+}
+
+.curation-read-btn:hover {
+  opacity: 0.88;
+}
+
+.curation-ext-link {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.curation-ext-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.curation-subhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.curation-subhead h3 {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
+  margin: 0;
+}
+
+.curation-season-note {
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.curation-seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.curation-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--s-ink, var(--ink));
+  border-radius: 6px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.curation-card:hover {
+  border-color: var(--rule-strong);
+  border-top-color: var(--s-ink, var(--ink));
+  background: #fffefb;
+}
+
+.curation-card__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.curation-card__date {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.curation-card__title {
+  font-size: 16px;
+  line-height: 1.42;
+  margin: 0;
+}
+
+.curation-card__excerpt {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.curation-card__foot {
+  padding-top: 8px;
+  margin-top: 2px;
+  border-top: 1px solid #ece5d8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.curation-card__link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--s-ink, var(--ink));
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.curation-card__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* =========================================
    MAGAZINE HOME: HERO + CURATED PICKS
    ========================================= */
 .hero-spread {
@@ -1267,6 +1479,16 @@ button {
 
 /* Responsive */
 @media (max-width: 980px) {
+  .curation-spotlight {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .curation-seasonal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero-spread,
   .series-layout {
     grid-template-columns: 1fr;
@@ -1335,6 +1557,20 @@ button {
     padding: 5px 8px;
     font-size: 12.5px;
     max-width: 165px;
+  }
+
+  .curation-section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+  }
+
+  .curation-spotlight {
+    padding: 16px;
+  }
+
+  .curation-seasonal-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 
   .hero-spread {

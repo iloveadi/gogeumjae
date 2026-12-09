@@ -78,6 +78,7 @@ const BLOGS = [
 
 const state = {
   posts: [],
+  curationPosts: [],
   blogMeta: {},
   filterBlog: "all", // 'all' | blog.id | 'latest'
   sortBy: "newest",
@@ -97,6 +98,7 @@ const els = {
   seriesNav: document.getElementById("seriesNav"),
   seriesViewTabs: document.getElementById("seriesViewTabs"),
   seriesSelect: document.getElementById("seriesSelect"),
+  curationSection: document.getElementById("curationSection"),
   searchDrawer: document.getElementById("searchDrawer"),
   toggleSearchBtn: document.getElementById("toggleSearchBtn"),
   searchInput: document.getElementById("searchInput"),
@@ -423,9 +425,218 @@ function getFilteredPosts() {
   return filtered;
 }
 
+function getKstDateInfo() {
+  const now = new Date();
+  const kstMs = now.getTime() + 9 * 60 * 60 * 1000;
+  const kst = new Date(kstMs);
+  const year = kst.getUTCFullYear();
+  const month = kst.getUTCMonth() + 1;
+  const day = kst.getUTCDate();
+  const dateKey = `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+  const dateDisplay = `${year}.${String(month).padStart(2, "0")}.${String(day).padStart(2, "0")}`;
+  return { year, month, day, dateKey, dateDisplay };
+}
+
+function hashString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i += 1) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function getSeasonProfile(month) {
+  if (month >= 3 && month <= 5) {
+    return {
+      seasonName: "봄",
+      note: "봄빛과 새싹, 춘흥의 시편을 모았습니다",
+      keywords: ["봄", "춘", "꽃", "매화", "버들", "나비", "비", "보리", "새", "농사", "약초"],
+    };
+  }
+  if (month >= 6 && month <= 8) {
+    return {
+      seasonName: "여름",
+      note: "여름날 물길과 산천, 더위를 식히던 기록",
+      keywords: ["여름", "하", "비", "강", "물", "나루", "매미", "소나기", "부채", "더위", "바다"],
+    };
+  }
+  if (month >= 9 && month <= 11) {
+    return {
+      seasonName: "가을",
+      note: "가을바람과 단풍, 추수·사색의 기록",
+      keywords: ["가을", "추", "국화", "달", "기러기", "서리", "단풍", "산", "바람", "수확", "밤"],
+    };
+  }
+  return {
+    seasonName: "겨울",
+    note: "겨울밤 촛불과 눈, 따스한 양생과 서간의 기록",
+    keywords: ["겨울", "동", "눈", "설", "추위", "촛불", "밤", "안부", "편지", "약", "만두", "국", "불"],
+  };
+}
+
+function formatIsoToDotDate(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return formatDate(d);
+}
+
+async function loadCuration() {
+  try {
+    const res = await fetch("./posts.json", { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    const posts = Array.isArray(data) ? data : data?.posts;
+    if (!Array.isArray(posts) || posts.length === 0) return;
+
+    state.curationPosts = posts.filter((p) => p && p.title && p.link);
+    renderCuration();
+  } catch {
+    // posts.json 로드 실패 시 큐레이션 영역을 숨긴 채 기존 서재 목록만 정상 표시
+    state.curationPosts = [];
+    els.curationSection.hidden = true;
+  }
+}
+
+function renderCuration() {
+  const hasQuery = Boolean(state.searchQuery.trim() || state.activeTag);
+  if (state.filterBlog !== "all" || hasQuery || state.curationPosts.length === 0) {
+    els.curationSection.hidden = true;
+    return;
+  }
+
+  const posts = state.curationPosts;
+  const { dateKey, dateDisplay, month } = getKstDateInfo();
+  const season = getSeasonProfile(month);
+
+  // 1. [오늘의 고금 한 점]: KST 날짜 시드 기반 매일 다른 1편 선정
+  const spotlightIdx = hashString(`spotlight-${dateKey}`) % posts.length;
+  const spotlight = posts[spotlightIdx];
+
+  // 2. [계절·시대의 추천 글]: 계절/인문 키워드 + 날짜 시드 기반으로 서로 다른 블로그 3편 선정
+  const humanitiesHints = ["기록", "시", "그림", "도읍", "편지", "음식", "사료", "사람", "이름", "약"];
+  const scored = posts
+    .filter((p) => p.link !== spotlight.link)
+    .map((p) => {
+      const hay = `${p.title} ${p.summary || ""} ${(p.tags || []).join(" ")}`;
+      let score = 0;
+      season.keywords.forEach((kw) => {
+        if (hay.includes(kw)) score += 4;
+      });
+      humanitiesHints.forEach((kw) => {
+        if (hay.includes(kw)) score += 1;
+      });
+      // 매일 같은 동점 글이 고정되지 않도록 날짜 시드 가중치 추가
+      const dailyJitter = (hashString(`${dateKey}-${p.link}`) % 100) / 100;
+      return { post: p, score: score + dailyJitter };
+    })
+    .sort((a, b) => b.score - a.score);
+
+  const seasonalPicks = [];
+  const usedBlogs = new Set([spotlight.blogId]);
+
+  for (const item of scored) {
+    if (!usedBlogs.has(item.post.blogId)) {
+      seasonalPicks.push(item.post);
+      usedBlogs.add(item.post.blogId);
+    }
+    if (seasonalPicks.length === 3) break;
+  }
+
+  // 만약 3편 미만이면 같은 블로그 조건만 완화해 3편 채움
+  if (seasonalPicks.length < 3) {
+    const usedPickBlogs = new Set(seasonalPicks.map((p) => p.blogId));
+    for (const item of scored) {
+      if (seasonalPicks.length >= 3) break;
+      if (!usedPickBlogs.has(item.post.blogId)) {
+        seasonalPicks.push(item.post);
+        usedPickBlogs.add(item.post.blogId);
+      }
+    }
+  }
+
+  els.curationSection.innerHTML = `
+    <article class="curation-spotlight theme-${escapeHtml(spotlight.blogId || "hanjeom")}">
+      <div class="curation-spotlight__body">
+        <div class="curation-label-row">
+          <span class="curation-kicker">오늘의 고금 한 점</span>
+          <span class="series-pill">${escapeHtml(spotlight.blogName || "")}</span>
+          <time class="curation-date-chip">${escapeHtml(dateDisplay)} 선정</time>
+        </div>
+        <h2 class="curation-spotlight__title">${escapeHtml(spotlight.title)}</h2>
+        <p class="curation-spotlight__excerpt">${escapeHtml(spotlight.summary || "")}</p>
+      </div>
+      <div class="curation-spotlight__actions">
+        <a
+          class="curation-read-btn"
+          href="${escapeHtml(spotlight.link)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-curation-link="${escapeHtml(spotlight.link)}"
+        >
+          읽어보기 →
+        </a>
+        <a
+          class="curation-ext-link"
+          href="${escapeHtml(spotlight.link)}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          원문 ↗
+        </a>
+      </div>
+    </article>
+
+    <div class="curation-subhead">
+      <h3>계절·시대의 추천 글 · ${escapeHtml(season.seasonName)}</h3>
+      <span class="curation-season-note">${escapeHtml(season.note)}</span>
+    </div>
+
+    <div class="curation-seasonal-grid">
+      ${seasonalPicks
+        .map(
+          (p) => `
+        <article class="curation-card theme-${escapeHtml(p.blogId || "hanjeom")}">
+          <div class="curation-card__meta">
+            <span class="series-pill">${escapeHtml(p.blogName || "")}</span>
+            <time class="curation-card__date">${escapeHtml(formatIsoToDotDate(p.published))}</time>
+          </div>
+          <h4 class="curation-card__title">${escapeHtml(p.title)}</h4>
+          <p class="curation-card__excerpt">${escapeHtml(p.summary || "")}</p>
+          <div class="curation-card__foot">
+            <a
+              class="curation-card__link"
+              href="${escapeHtml(p.link)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-curation-link="${escapeHtml(p.link)}"
+            >
+              읽어보기 →
+            </a>
+            <a
+              class="curation-ext-link"
+              href="${escapeHtml(p.link)}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              원문 ↗
+            </a>
+          </div>
+        </article>
+      `
+        )
+        .join("")}
+    </div>
+  `;
+
+  els.curationSection.hidden = false;
+}
+
 function renderMain() {
   if (state.loading) return;
   renderTagBar();
+  renderCuration();
 
   const hasQuery = Boolean(state.searchQuery.trim() || state.activeTag);
   if (state.filterBlog === "all" && !hasQuery) {
@@ -778,6 +989,17 @@ els.tagBar.addEventListener("click", (e) => {
   renderMain();
 });
 
+els.curationSection.addEventListener("click", (e) => {
+  const trigger = e.target.closest("[data-curation-link]");
+  if (!trigger) return;
+  const link = trigger.dataset.curationLink;
+  const loadedPost = state.posts.find((p) => p.link === link || p.url === link);
+  if (loadedPost) {
+    e.preventDefault();
+    openReader(loadedPost.uid);
+  }
+});
+
 els.mainView.addEventListener("click", (e) => {
   const jumpFilter = e.target.closest("[data-filter-jump]");
   if (jumpFilter) {
@@ -848,4 +1070,5 @@ document.addEventListener("keydown", (e) => {
 initAnalytics();
 initHeaderMeta();
 initVisitCounter();
+loadCuration();
 loadAllFeeds();
