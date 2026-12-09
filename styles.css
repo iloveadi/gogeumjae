@@ -99,7 +99,58 @@ button {
   margin-left: auto;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.lang-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none !important;
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: background-color 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+.lang-ko {
+  background: var(--ink);
+  color: var(--surface);
+  border: 1px solid var(--ink);
+}
+
+.lang-en {
+  background: var(--hanjeom-soft);
+  color: var(--hanjeom-ink);
+  border: 1px solid #b5cdd4;
+}
+
+.lang-en:hover {
+  background: var(--hanjeom-ink);
+  color: #fff;
+  border-color: var(--hanjeom-ink);
+}
+
+.lang-jp {
+  background: var(--samhan-soft);
+  color: var(--samhan-ink);
+  border: 1px solid #dfb9b6;
+}
+
+.lang-jp:hover {
+  background: var(--samhan-ink);
+  color: #fff;
+  border-color: var(--samhan-ink);
 }
 
 .icon-text-btn {
@@ -854,6 +905,7 @@ button {
   padding: 0;
   font-size: inherit;
   color: inherit;
+  text-decoration: none;
   cursor: pointer;
 }
 

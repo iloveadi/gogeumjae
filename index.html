@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>고금재(古今齋) — 옛것과 오늘을 잇는 서재</title>
+  <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -21,6 +25,11 @@
         <span class="utility-sep">·</span>
         <span id="totalIssueText" class="utility-count">고금재의 기록을 모으는 중…</span>
         <div class="utility-actions">
+          <div class="lang-switch" aria-label="언어 선택">
+            <span class="lang-item lang-ko is-current" aria-current="page">KO</span>
+            <a class="lang-item lang-en" href="https://en.erafolio.com" target="_blank" rel="noopener noreferrer" title="English Edition">EN</a>
+            <a class="lang-item lang-jp" href="https://jp.erafolio.com" target="_blank" rel="noopener noreferrer" title="日本語版">JP</a>
+          </div>
           <button id="toggleSearchBtn" class="icon-text-btn" type="button" aria-expanded="false">
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.4"/>
@@ -99,6 +108,10 @@
         <div id="footerLinks" class="footer-links"></div>
         <p class="footer-copy">
           <span>© 古今齋 고금재</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-text-btn" href="https://en.erafolio.com" target="_blank" rel="noopener noreferrer">English</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-text-btn" href="https://jp.erafolio.com" target="_blank" rel="noopener noreferrer">日本語</a>
           <span class="footer-sep" aria-hidden="true">·</span>
           <button id="privacyInfoBtn" class="footer-text-btn" type="button">개인정보처리방침</button>
           <span id="visitCounterWrap" hidden>
