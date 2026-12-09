@@ -98,6 +98,7 @@ const els = {
   seriesNav: document.getElementById("seriesNav"),
   seriesViewTabs: document.getElementById("seriesViewTabs"),
   seriesSelect: document.getElementById("seriesSelect"),
+  searchResultsSection: document.getElementById("searchResultsSection"),
   curationSection: document.getElementById("curationSection"),
   searchDrawer: document.getElementById("searchDrawer"),
   toggleSearchBtn: document.getElementById("toggleSearchBtn"),
@@ -491,6 +492,7 @@ async function loadCuration() {
     if (!Array.isArray(posts) || posts.length === 0) return;
 
     state.curationPosts = posts.filter((p) => p && p.title && p.link);
+    renderSearchResults();
     renderCuration();
   } catch {
     // posts.json 로드 실패 시 큐레이션 영역을 숨긴 채 기존 서재 목록만 정상 표시
@@ -633,13 +635,145 @@ function renderCuration() {
   els.curationSection.hidden = false;
 }
 
+function highlightTerms(text, terms) {
+  let safe = escapeHtml(text);
+  for (const term of terms) {
+    if (!term) continue;
+    const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(`(${escapedTerm})`, "gi");
+    safe = safe.replace(re, '<mark class="search-hl">$1</mark>');
+  }
+  return safe;
+}
+
+function renderSearchResults() {
+  const rawQuery = state.searchQuery.trim();
+  if (!rawQuery) {
+    els.searchResultsSection.hidden = true;
+    els.searchResultsSection.innerHTML = "";
+    return;
+  }
+
+  const terms = rawQuery
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean);
+
+  // posts.json 데이터 우선 사용 (미로드 시 실시간 피드 폴백)
+  const sourcePosts =
+    state.curationPosts.length > 0
+      ? state.curationPosts
+      : state.posts.map((p) => ({
+          blogId: p.blogId,
+          blogName: p.blogName,
+          title: p.title,
+          link: p.url,
+          published: p.published,
+          summary: p.excerpt,
+          tags: p.tags,
+        }));
+
+  const matches = sourcePosts
+    .map((post) => {
+      const titleLc = (post.title || "").toLowerCase();
+      const summaryLc = (post.summary || "").toLowerCase();
+      const blogLc = (post.blogName || "").toLowerCase();
+      const tagsLc = (post.tags || []).join(" ").toLowerCase();
+      const combined = `${titleLc} ${summaryLc} ${blogLc} ${tagsLc}`;
+
+      if (!terms.every((t) => combined.includes(t))) return null;
+
+      let score = 0;
+      for (const t of terms) {
+        if (titleLc.includes(t)) score += 6;
+        if (tagsLc.includes(t)) score += 4;
+        if (blogLc.includes(t)) score += 3;
+        if (summaryLc.includes(t)) score += 1;
+      }
+      return { post, score };
+    })
+    .filter(Boolean)
+    .sort((a, b) => {
+      if (b.score !== a.score) return b.score - a.score;
+      const ta = a.post.published ? Date.parse(a.post.published) : 0;
+      const tb = b.post.published ? Date.parse(b.post.published) : 0;
+      return tb - ta;
+    });
+
+  const visibleMatches = matches.slice(0, 12).map((m) => m.post);
+  const countNote =
+    matches.length > 12
+      ? `총 ${matches.length}편 중 12편 표시`
+      : `총 ${matches.length}편`;
+
+  els.searchResultsSection.innerHTML = `
+    <div class="search-results__head">
+      <div class="search-results__title-wrap">
+        <h2>통합 검색 결과</h2>
+        <span class="search-results__meta">‘${escapeHtml(rawQuery)}’ · ${countNote}</span>
+      </div>
+      <button id="resetSearchBtn" class="search-reset-btn" type="button">검색 닫기</button>
+    </div>
+    ${
+      visibleMatches.length > 0
+        ? `<div class="search-results-grid">
+            ${visibleMatches
+              .map(
+                (p) => `
+              <article class="curation-card theme-${escapeHtml(p.blogId || "hanjeom")}">
+                <div class="curation-card__meta">
+                  <span class="series-pill">${highlightTerms(p.blogName || "", terms)}</span>
+                  <time class="curation-card__date">${escapeHtml(formatIsoToDotDate(p.published))}</time>
+                </div>
+                <h3 class="curation-card__title">${highlightTerms(p.title || "", terms)}</h3>
+                <p class="curation-card__excerpt">${highlightTerms(p.summary || "", terms)}</p>
+                ${
+                  p.tags?.length
+                    ? `<div class="search-card__tags">${p.tags
+                        .slice(0, 3)
+                        .map((t) => `<span class="search-card__tag">${highlightTerms(t, terms)}</span>`)
+                        .join("")}</div>`
+                    : ""
+                }
+                <div class="curation-card__foot">
+                  <a
+                    class="curation-card__link"
+                    href="${escapeHtml(p.link)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-curation-link="${escapeHtml(p.link)}"
+                  >
+                    읽어보기 →
+                  </a>
+                  <a
+                    class="curation-ext-link"
+                    href="${escapeHtml(p.link)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    원문 ↗
+                  </a>
+                </div>
+              </article>
+            `
+              )
+              .join("")}
+          </div>`
+        : `<div class="search-empty">‘${escapeHtml(rawQuery)}’와 일치하는 글이 없습니다. 다른 키워드로 찾아보세요.</div>`
+    }
+  `;
+
+  els.searchResultsSection.hidden = false;
+}
+
 function renderMain() {
   if (state.loading) return;
   renderTagBar();
+  renderSearchResults();
   renderCuration();
 
-  const hasQuery = Boolean(state.searchQuery.trim() || state.activeTag);
-  if (state.filterBlog === "all" && !hasQuery) {
+  const hasTagFilter = Boolean(state.activeTag);
+  if (state.filterBlog === "all" && !hasTagFilter) {
     renderMagazineHome();
   } else {
     renderFilteredGrid();
@@ -987,6 +1121,25 @@ els.tagBar.addEventListener("click", (e) => {
   if (!btn) return;
   state.activeTag = btn.dataset.tag || "";
   renderMain();
+});
+
+els.searchResultsSection.addEventListener("click", (e) => {
+  if (e.target.closest("#resetSearchBtn")) {
+    state.searchQuery = "";
+    els.searchInput.value = "";
+    els.clearSearchBtn.hidden = true;
+    renderMain();
+    return;
+  }
+
+  const trigger = e.target.closest("[data-curation-link]");
+  if (!trigger) return;
+  const link = trigger.dataset.curationLink;
+  const loadedPost = state.posts.find((p) => p.link === link || p.url === link);
+  if (loadedPost) {
+    e.preventDefault();
+    openReader(loadedPost.uid);
+  }
 });
 
 els.curationSection.addEventListener("click", (e) => {

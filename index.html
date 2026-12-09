@@ -67,22 +67,27 @@
         </div>
       </nav>
 
-      <!-- 접이식 검색 & 태그 바 -->
+      <!-- 상단 통합 검색 바 (posts.json 기반) -->
+      <div class="global-search-bar" role="search" aria-label="통합 검색">
+        <div class="search-input-wrap">
+          <svg class="search-svg" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M10.5 10.5L13.75 13.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="아홉 서재 통합 검색 — 제목, 요약, 블로그명, 태그로 찾기…"
+            autocomplete="off"
+          />
+          <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="검색어 지우기">✕</button>
+        </div>
+      </div>
+
+      <!-- 접이식 정렬 & 주제 태그 바 -->
       <div id="searchDrawer" class="search-drawer" hidden>
         <div class="search-drawer__inner">
-          <div class="search-input-wrap">
-            <svg class="search-svg" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.4"/>
-              <path d="M10.5 10.5L13.75 13.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-            </svg>
-            <input
-              id="searchInput"
-              type="search"
-              placeholder="제목, 본문, 인물, 지명, 태그로 찾아보기…"
-              autocomplete="off"
-            />
-            <button id="clearSearchBtn" class="clear-btn" type="button" hidden aria-label="지우기">✕</button>
-          </div>
+          <span class="drawer-label">주제 · 정렬</span>
           <select id="sortSelect" class="sort-select" aria-label="정렬">
             <option value="newest">최신순</option>
             <option value="oldest">오래된순</option>
@@ -92,6 +97,9 @@
         <div id="tagBar" class="tag-bar" aria-label="주제 태그"></div>
       </div>
     </header>
+
+    <!-- 통합 검색 결과 영역 (검색어 입력 시 표시, 최대 12건) -->
+    <section id="searchResultsSection" class="search-results-section" aria-label="통합 검색 결과" hidden></section>
 
     <!-- 오늘의 자동 큐레이션 (posts.json 기반) -->
     <section id="curationSection" class="curation-section" aria-label="오늘의 자동 큐레이션" hidden></section>
