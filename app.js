@@ -476,6 +476,19 @@ function getSeasonProfile(month) {
   };
 }
 
+function cleanSummaryText(str) {
+  return String(str || "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function getPostThumb(post) {
+  if (post?.thumb) return post.thumb;
+  const live = state.posts.find((p) => p.url === post?.link || p.link === post?.link);
+  return live?.thumb || "";
+}
+
 function formatIsoToDotDate(iso) {
   if (!iso) return "";
   const d = new Date(iso);
@@ -560,6 +573,11 @@ function renderCuration() {
 
   els.curationSection.innerHTML = `
     <article class="curation-spotlight theme-${escapeHtml(spotlight.blogId || "hanjeom")}">
+      ${
+        getPostThumb(spotlight)
+          ? `<div class="curation-spotlight__media"><img src="${escapeHtml(getPostThumb(spotlight))}" alt="" loading="lazy" /></div>`
+          : ""
+      }
       <div class="curation-spotlight__body">
         <div class="curation-label-row">
           <span class="curation-kicker">오늘의 고금 한 점</span>
@@ -567,7 +585,7 @@ function renderCuration() {
           <time class="curation-date-chip">${escapeHtml(dateDisplay)} 선정</time>
         </div>
         <h2 class="curation-spotlight__title">${escapeHtml(spotlight.title)}</h2>
-        <p class="curation-spotlight__excerpt">${escapeHtml(spotlight.summary || "")}</p>
+        <p class="curation-spotlight__excerpt">${escapeHtml(cleanSummaryText(spotlight.summary))}</p>
       </div>
       <div class="curation-spotlight__actions">
         <a
@@ -597,15 +615,21 @@ function renderCuration() {
 
     <div class="curation-seasonal-grid">
       ${seasonalPicks
-        .map(
-          (p) => `
+        .map((p) => {
+          const thumb = getPostThumb(p);
+          return `
         <article class="curation-card theme-${escapeHtml(p.blogId || "hanjeom")}">
+          ${
+            thumb
+              ? `<div class="curation-card__media"><img src="${escapeHtml(thumb)}" alt="" loading="lazy" /></div>`
+              : ""
+          }
           <div class="curation-card__meta">
             <span class="series-pill">${escapeHtml(p.blogName || "")}</span>
             <time class="curation-card__date">${escapeHtml(formatIsoToDotDate(p.published))}</time>
           </div>
           <h4 class="curation-card__title">${escapeHtml(p.title)}</h4>
-          <p class="curation-card__excerpt">${escapeHtml(p.summary || "")}</p>
+          <p class="curation-card__excerpt">${escapeHtml(cleanSummaryText(p.summary))}</p>
           <div class="curation-card__foot">
             <a
               class="curation-card__link"
@@ -626,8 +650,8 @@ function renderCuration() {
             </a>
           </div>
         </article>
-      `
-        )
+      `;
+        })
         .join("")}
     </div>
   `;
@@ -718,15 +742,21 @@ function renderSearchResults() {
       visibleMatches.length > 0
         ? `<div class="search-results-grid">
             ${visibleMatches
-              .map(
-                (p) => `
+              .map((p) => {
+                const thumb = getPostThumb(p);
+                return `
               <article class="curation-card theme-${escapeHtml(p.blogId || "hanjeom")}">
+                ${
+                  thumb
+                    ? `<div class="curation-card__media"><img src="${escapeHtml(thumb)}" alt="" loading="lazy" /></div>`
+                    : ""
+                }
                 <div class="curation-card__meta">
                   <span class="series-pill">${highlightTerms(p.blogName || "", terms)}</span>
                   <time class="curation-card__date">${escapeHtml(formatIsoToDotDate(p.published))}</time>
                 </div>
                 <h3 class="curation-card__title">${highlightTerms(p.title || "", terms)}</h3>
-                <p class="curation-card__excerpt">${highlightTerms(p.summary || "", terms)}</p>
+                <p class="curation-card__excerpt">${highlightTerms(cleanSummaryText(p.summary), terms)}</p>
                 ${
                   p.tags?.length
                     ? `<div class="search-card__tags">${p.tags
@@ -755,8 +785,8 @@ function renderSearchResults() {
                   </a>
                 </div>
               </article>
-            `
-              )
+            `;
+              })
               .join("")}
           </div>`
         : `<div class="search-empty">‘${escapeHtml(rawQuery)}’와 일치하는 글이 없습니다. 다른 키워드로 찾아보세요.</div>`

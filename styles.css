@@ -548,12 +548,48 @@ mark.search-hl {
   border: 1px solid var(--rule);
   border-left: 4px solid var(--s-ink, var(--ink));
   border-radius: 6px;
-  padding: 22px 24px;
+  padding: 20px 22px;
   margin-bottom: 24px;
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
+  align-items: center;
+  gap: 22px;
+}
+
+.curation-spotlight__media {
+  width: 260px;
+  aspect-ratio: 16 / 9;
+  flex-shrink: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface-warm);
+}
+
+.curation-spotlight__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.curation-card__media {
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface-warm);
+  margin-bottom: 4px;
+}
+
+.curation-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.curation-card:hover .curation-card__media img {
+  transform: scale(1.02);
 }
 
 .curation-spotlight__body {
@@ -1605,6 +1641,11 @@ mark.search-hl {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+  }
+
+  .curation-spotlight__media {
+    width: 100%;
+    max-width: 360px;
   }
 
   .curation-seasonal-grid,

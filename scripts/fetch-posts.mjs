@@ -81,6 +81,15 @@ function decodeXmlEntities(str) {
   if (!str) return "";
   return str
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&ndash;/gi, "–")
+    .replace(/&mdash;/gi, "—")
+    .replace(/&lsquo;/gi, "‘")
+    .replace(/&rsquo;/gi, "’")
+    .replace(/&ldquo;/gi, "“")
+    .replace(/&rdquo;/gi, "”")
+    .replace(/&hellip;/gi, "…")
+    .replace(/&middot;/gi, "·")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"')
@@ -139,6 +148,22 @@ function extractCategories(blockXml) {
   return tags;
 }
 
+function extractThumbUrl(blockXml, contentRaw) {
+  const decodedHtml = decodeXmlEntities(contentRaw || "");
+  const imgMatch = decodedHtml.match(/<img\b[^>]*\bsrc=['"]([^'"]+)['"]/i);
+  if (imgMatch) {
+    return imgMatch[1].trim();
+  }
+  const mediaMatch = blockXml.match(/<media:thumbnail\b[^>]*\burl=['"]([^'"]+)['"]/i);
+  if (mediaMatch) {
+    return decodeXmlEntities(mediaMatch[1])
+      .trim()
+      .replace(/\/s72-c\//, "/s800/")
+      .replace(/\/w72-h72[^/]*\//, "/s800/");
+  }
+  return "";
+}
+
 function parseAtomFeed(xml, blog) {
   const entries = xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
   return entries
@@ -150,6 +175,7 @@ function parseAtomFeed(xml, blog) {
       const contentRaw =
         extractTagValue(entryXml, "content") || extractTagValue(entryXml, "summary");
       const tags = extractCategories(entryXml);
+      const thumb = extractThumbUrl(entryXml, contentRaw);
 
       if (!link) return null;
       return {
@@ -160,6 +186,7 @@ function parseAtomFeed(xml, blog) {
         published: publishedRaw ? new Date(publishedRaw).toISOString() : "",
         summary: stripHtmlToSummary(contentRaw, 150),
         tags,
+        thumb,
       };
     })
     .filter(Boolean);
@@ -176,6 +203,7 @@ function parseRssFeed(xml, blog) {
       const contentRaw =
         extractTagValue(itemXml, "content:encoded") || extractTagValue(itemXml, "description");
       const tags = extractCategories(itemXml);
+      const thumb = extractThumbUrl(itemXml, contentRaw);
 
       if (!link) return null;
       return {
@@ -186,6 +214,7 @@ function parseRssFeed(xml, blog) {
         published: publishedRaw ? new Date(publishedRaw).toISOString() : "",
         summary: stripHtmlToSummary(contentRaw, 150),
         tags,
+        thumb,
       };
     })
     .filter(Boolean);
@@ -257,6 +286,7 @@ async function main() {
           if (
             prev.title !== post.title ||
             prev.summary !== post.summary ||
+            (prev.thumb || "") !== (post.thumb || "") ||
             JSON.stringify(prev.tags) !== JSON.stringify(post.tags)
           ) {
             postByLink.set(post.link, post);
