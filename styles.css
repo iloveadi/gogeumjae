@@ -2157,7 +2157,36 @@ mark.search-hl {
   .bgm-bar {
     bottom: 12px;
     right: 12px;
-    width: 292px;
+    width: 256px;
+    gap: 6px;
+    padding: 8px 10px 9px;
+  }
+
+  .bgm-bar.is-collapsed {
+    padding: 5px 9px;
+  }
+
+  .bgm-head {
+    padding-bottom: 5px;
+    gap: 5px;
+  }
+
+  .bgm-label {
+    font-size: 11px;
+  }
+
+  .bgm-play-btn {
+    width: 26px;
+    height: 26px;
+  }
+
+  .bgm-select {
+    font-size: 11.5px;
+    padding: 3px 6px;
+  }
+
+  .bgm-time {
+    font-size: 10.5px;
   }
 
   .masthead-banner-wrap {

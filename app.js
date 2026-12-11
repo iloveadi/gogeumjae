@@ -1387,27 +1387,36 @@ function initBgmPlayer() {
 
   const reclampPosition = initDraggableBgm(bar);
 
-  const setCollapsed = (collapsed) => {
+  const setCollapsed = (collapsed, persist = true) => {
     bar.classList.toggle("is-collapsed", collapsed);
     if (miniPlayBtn) miniPlayBtn.hidden = !collapsed;
     if (collapseBtn) {
       collapseBtn.setAttribute("aria-expanded", String(!collapsed));
       collapseBtn.setAttribute("aria-label", collapsed ? "플레이어 펼치기" : "플레이어 접기");
     }
-    try {
-      localStorage.setItem("gogeumjae_bgm_collapsed", collapsed ? "1" : "0");
-    } catch {
-      // ignore storage errors
+    if (persist) {
+      try {
+        localStorage.setItem("gogeumjae_bgm_collapsed", collapsed ? "1" : "0");
+      } catch {
+        // ignore storage errors
+      }
     }
     reclampPosition();
   };
 
+  let savedCollapsed = null;
   try {
-    if (localStorage.getItem("gogeumjae_bgm_collapsed") === "1") {
-      setCollapsed(true);
-    }
+    savedCollapsed = localStorage.getItem("gogeumjae_bgm_collapsed");
   } catch {
     // ignore storage errors
+  }
+
+  if (savedCollapsed === "1") {
+    setCollapsed(true, false);
+  } else if (savedCollapsed === "0") {
+    setCollapsed(false, false);
+  } else if (window.matchMedia("(max-width: 640px)").matches) {
+    setCollapsed(true, false);
   }
 
   if (collapseBtn) {
