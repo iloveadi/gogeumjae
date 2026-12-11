@@ -1250,8 +1250,316 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && !els.readerModal.hidden) closeReader();
 });
 
+const BGM_TRACKS = [
+  {
+    title: "한지에 번진 먹 (Ink on Hanji)",
+    src: "./mp3/한지에 번진 먹(Ink on Hanji).mp3",
+  },
+  {
+    title: "달빛 마당 (Moonlit Courtyard)",
+    src: "./mp3/달빛 마당 (Moonlit Courtyard).mp3",
+  },
+  {
+    title: "새벽 안개 (Morning Mist)",
+    src: "./mp3/새벽 안개 (Morning Mist).mp3",
+  },
+];
+
+function formatAudioTime(seconds) {
+  if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
+  const mins = Math.floor(seconds / 60);
+  const secs = Math.floor(seconds % 60);
+  return `${mins}:${String(secs).padStart(2, "0")}`;
+}
+
+function initDraggableBgm(bar) {
+  const POS_KEY = "gogeumjae_bgm_pos";
+  const MARGIN = 8;
+
+  const clampPosition = (left, top) => {
+    const rect = bar.getBoundingClientRect();
+    const maxLeft = Math.max(MARGIN, window.innerWidth - rect.width - MARGIN);
+    const maxTop = Math.max(MARGIN, window.innerHeight - rect.height - MARGIN);
+    return {
+      left: Math.min(Math.max(MARGIN, left), maxLeft),
+      top: Math.min(Math.max(MARGIN, top), maxTop),
+    };
+  };
+
+  const applyPosition = (left, top) => {
+    const clamped = clampPosition(left, top);
+    bar.style.left = `${Math.round(clamped.left)}px`;
+    bar.style.top = `${Math.round(clamped.top)}px`;
+    bar.style.right = "auto";
+    bar.style.bottom = "auto";
+    return clamped;
+  };
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(POS_KEY) || "null");
+    if (saved && Number.isFinite(saved.left) && Number.isFinite(saved.top)) {
+      applyPosition(saved.left, saved.top);
+    }
+  } catch {
+    // ignore storage errors
+  }
+
+  let dragState = null;
+
+  bar.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0 && e.pointerType === "mouse") return;
+    if (e.target.closest("button, select, input, option, a")) return;
+
+    const rect = bar.getBoundingClientRect();
+    dragState = {
+      pointerId: e.pointerId,
+      startX: e.clientX,
+      startY: e.clientY,
+      originLeft: rect.left,
+      originTop: rect.top,
+      moved: false,
+    };
+    bar.setPointerCapture(e.pointerId);
+  });
+
+  bar.addEventListener("pointermove", (e) => {
+    if (!dragState || e.pointerId !== dragState.pointerId) return;
+    const dx = e.clientX - dragState.startX;
+    const dy = e.clientY - dragState.startY;
+    if (!dragState.moved && Math.hypot(dx, dy) < 4) return;
+    dragState.moved = true;
+    bar.classList.add("is-dragging");
+    applyPosition(dragState.originLeft + dx, dragState.originTop + dy);
+  });
+
+  const endDrag = (e) => {
+    if (!dragState || e.pointerId !== dragState.pointerId) return;
+    const wasMoved = dragState.moved;
+    dragState = null;
+    bar.classList.remove("is-dragging");
+    if (wasMoved) {
+      const rect = bar.getBoundingClientRect();
+      try {
+        localStorage.setItem(POS_KEY, JSON.stringify({ left: rect.left, top: rect.top }));
+      } catch {
+        // ignore storage errors
+      }
+    }
+  };
+
+  bar.addEventListener("pointerup", endDrag);
+  bar.addEventListener("pointercancel", endDrag);
+
+  window.addEventListener("resize", () => {
+    if (bar.style.left && bar.style.top) {
+      const rect = bar.getBoundingClientRect();
+      applyPosition(rect.left, rect.top);
+    }
+  });
+
+  return () => {
+    if (bar.style.left && bar.style.top) {
+      const rect = bar.getBoundingClientRect();
+      applyPosition(rect.left, rect.top);
+    }
+  };
+}
+
+function initBgmPlayer() {
+  const bar = document.getElementById("bgmBar");
+  const audio = document.getElementById("bgmAudio");
+  const playBtn = document.getElementById("bgmPlayBtn");
+  const miniPlayBtn = document.getElementById("bgmPlayMiniBtn");
+  const collapseBtn = document.getElementById("bgmCollapseBtn");
+  const prevBtn = document.getElementById("bgmPrevBtn");
+  const nextBtn = document.getElementById("bgmNextBtn");
+  const selectEl = document.getElementById("bgmSelect");
+  const seek = document.getElementById("bgmSeek");
+  const timeEl = document.getElementById("bgmTime");
+  const muteBtn = document.getElementById("bgmMuteBtn");
+  if (!bar || !audio || !playBtn || !selectEl || !seek || !timeEl || !muteBtn) return;
+
+  const playButtons = [playBtn, miniPlayBtn].filter(Boolean);
+  const iconVol = muteBtn.querySelector(".bgm-icon-vol");
+  const iconMuted = muteBtn.querySelector(".bgm-icon-muted");
+  let isSeeking = false;
+  let currentIndex = 0;
+
+  const reclampPosition = initDraggableBgm(bar);
+
+  const setCollapsed = (collapsed) => {
+    bar.classList.toggle("is-collapsed", collapsed);
+    if (miniPlayBtn) miniPlayBtn.hidden = !collapsed;
+    if (collapseBtn) {
+      collapseBtn.setAttribute("aria-expanded", String(!collapsed));
+      collapseBtn.setAttribute("aria-label", collapsed ? "플레이어 펼치기" : "플레이어 접기");
+    }
+    try {
+      localStorage.setItem("gogeumjae_bgm_collapsed", collapsed ? "1" : "0");
+    } catch {
+      // ignore storage errors
+    }
+    reclampPosition();
+  };
+
+  try {
+    if (localStorage.getItem("gogeumjae_bgm_collapsed") === "1") {
+      setCollapsed(true);
+    }
+  } catch {
+    // ignore storage errors
+  }
+
+  if (collapseBtn) {
+    collapseBtn.addEventListener("click", () => {
+      setCollapsed(!bar.classList.contains("is-collapsed"));
+    });
+  }
+
+  selectEl.innerHTML = BGM_TRACKS.map(
+    (track, idx) => `<option value="${idx}">${track.title}</option>`
+  ).join("");
+
+  const playSafely = () => {
+    const p = audio.play();
+    if (p && typeof p.catch === "function") {
+      p.catch(() => {});
+    }
+  };
+
+  const loadTrack = (index, shouldPlay = false) => {
+    currentIndex = (index + BGM_TRACKS.length) % BGM_TRACKS.length;
+    const track = BGM_TRACKS[currentIndex];
+    selectEl.value = String(currentIndex);
+    audio.src = encodeURI(track.src);
+    audio.load();
+    seek.value = "0";
+    seek.style.setProperty("--bgm-progress", "0%");
+    timeEl.textContent = "0:00 / 0:00";
+    if (shouldPlay) {
+      playSafely();
+    }
+  };
+
+  const syncPlayState = () => {
+    const playing = !audio.paused && !audio.ended;
+    bar.classList.toggle("is-playing", playing);
+    playButtons.forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(playing));
+      btn.setAttribute("aria-label", playing ? "배경음악 일시정지" : "배경음악 재생");
+      const iconPlay = btn.querySelector(".bgm-icon-play");
+      const iconPause = btn.querySelector(".bgm-icon-pause");
+      if (iconPlay) iconPlay.hidden = playing;
+      if (iconPause) iconPause.hidden = !playing;
+    });
+  };
+
+  const syncMuteState = () => {
+    const muted = audio.muted || audio.volume === 0;
+    muteBtn.setAttribute("aria-pressed", String(muted));
+    muteBtn.setAttribute("aria-label", muted ? "음소거 해제" : "음소거");
+    muteBtn.title = muted ? "음소거 해제" : "음소거";
+    if (iconVol) iconVol.hidden = muted;
+    if (iconMuted) iconMuted.hidden = !muted;
+  };
+
+  const syncProgress = () => {
+    const duration = Number.isFinite(audio.duration) ? audio.duration : 0;
+    const current = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+    const pct = duration > 0 ? Math.min(100, (current / duration) * 100) : 0;
+    if (!isSeeking) {
+      seek.value = pct.toFixed(1);
+      seek.style.setProperty("--bgm-progress", `${pct.toFixed(1)}%`);
+    }
+    timeEl.textContent = `${formatAudioTime(current)} / ${formatAudioTime(duration)}`;
+  };
+
+  playButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (audio.paused) {
+        playSafely();
+      } else {
+        audio.pause();
+      }
+    });
+  });
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => loadTrack(currentIndex - 1, true));
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => loadTrack(currentIndex + 1, true));
+  }
+
+  selectEl.addEventListener("change", () => {
+    loadTrack(Number(selectEl.value) || 0, true);
+  });
+
+  muteBtn.addEventListener("click", () => {
+    audio.muted = !audio.muted;
+    syncMuteState();
+  });
+
+  seek.addEventListener("input", () => {
+    isSeeking = true;
+    const pct = Number(seek.value) || 0;
+    seek.style.setProperty("--bgm-progress", `${pct}%`);
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+      const previewTime = (pct / 100) * audio.duration;
+      timeEl.textContent = `${formatAudioTime(previewTime)} / ${formatAudioTime(audio.duration)}`;
+    }
+  });
+
+  seek.addEventListener("change", () => {
+    const pct = Number(seek.value) || 0;
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+      audio.currentTime = (pct / 100) * audio.duration;
+    }
+    isSeeking = false;
+    syncProgress();
+  });
+
+  audio.addEventListener("play", syncPlayState);
+  audio.addEventListener("pause", syncPlayState);
+  audio.addEventListener("ended", () => {
+    loadTrack(currentIndex + 1, true);
+  });
+  audio.addEventListener("loadedmetadata", syncProgress);
+  audio.addEventListener("timeupdate", syncProgress);
+
+  loadTrack(0, false);
+  syncPlayState();
+  syncMuteState();
+  syncProgress();
+
+  const tryAutoPlay = () => {
+    const p = audio.play();
+    if (p && typeof p.catch === "function") {
+      p.catch(() => {
+        const unlockOnFirstInteraction = (e) => {
+          if (playButtons.some((btn) => btn.contains(e.target))) return;
+          cleanupUnlock();
+          if (audio.paused) {
+            playSafely();
+          }
+        };
+        const cleanupUnlock = () => {
+          document.removeEventListener("pointerdown", unlockOnFirstInteraction, true);
+          document.removeEventListener("keydown", unlockOnFirstInteraction, true);
+        };
+        document.addEventListener("pointerdown", unlockOnFirstInteraction, true);
+        document.addEventListener("keydown", unlockOnFirstInteraction, true);
+      });
+    }
+  };
+
+  tryAutoPlay();
+}
+
 initAnalytics();
 initHeaderMeta();
 initVisitCounter();
+initBgmPlayer();
 loadCuration();
 loadAllFeeds();
