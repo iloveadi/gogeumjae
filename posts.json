@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T00:23:53.141Z",
-  "totalPosts": 335,
+  "updatedAt": "2026-12-12T23:16:58.775Z",
+  "totalPosts": 344,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,125 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "yakbang",
+      "blogName": "약방의 오래된 기록",
+      "title": "겨울에도 마르지 않는 잎 — 『동의보감』 「초부」가 적은 맥문동",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-maekmundong.html",
+      "published": "2026-12-12T23:15:59.973Z",
+      "summary": "겨울 마당의 푸른 잎 12월의 마당은 대개 회색입니다. 잎이 진 자리에 흙이 보이고, 남은 것은 마른 줄기입니다. 그런데 그 사이에 잎이 푸른 풀이 있습니다. 잎이 좁고 길며, 겨울에도 마르지 않습니다. 옛 약방은 그런 풀을 눈여겨보았습니다. 겨울에 다른 풀이 다 죽는…",
+      "tags": [
+        "본초·약재",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtIuHFWCQi-W_5ltj3tjQeB1qXn2Jar9MS-V9z8dPK5pxGoc_VcSlNhnuQmYPgpGrdorwl3cU0-Uq6cGlF1WOHlOIQw3yVnZBJn_OIUD9NGV6qGOYpGxXCszq0MJLai5tK1FRT9lbJU_9EGh1adRi8HcbPwEw3Q9LfMCceBLOpIH13WQxOJYOnT4fmLT0/s1200/yb2-cover.jpg"
+    },
+    {
+      "blogId": "jido",
+      "blogName": "지도 위의 이름",
+      "title": "동쪽을 편안히 하라 — 고타야·고창·안동, 930년 병산 아래",
+      "link": "https://jido-name.blogspot.com/2026/12/andong-gotaya-gochang-930.html",
+      "published": "2026-12-12T23:12:46.711Z",
+      "summary": "물이 모이는 고을 지금 지도에서 안동은 경상북도 북쪽에 있습니다. 낙동강이 이 고을을 지나 남으로 흐르고, 강 양쪽에 산이 겹겹이 서 있습니다. 물과 산이 만나는 자리라 일찍부터 사람이 모였습니다. 이 고을의 이름은 세 번 바뀌었습니다. 고타야(古陁耶), 고창(古昌),…",
+      "tags": [
+        "땅이름",
+        "지명유래"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXbEzJN7pOnsV5ByEpQ-PrSplM6mJ-TyEajsNuBdFyISmR7NRVjTokXPlJWgJRwjae8SUGYDC5zusn02PDuusYMmsgDO3H7Yu6Hm6Thd41vOKU_0cw_eq2KU-mH9TCzFpWOyU5ynASsz-0Tzkg1ldZ9F7nO1i1AK2hRSMQhrpwA_2KFX4rVMOMPqdBab4/s1200/jd2-cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "우야유회(雨夜有懷) — 인빈, 비 오는 밤 초당에 남은 시",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/inbin-uya-yuhwoe.html",
+      "published": "2026-12-12T23:09:13.943Z",
+      "summary": "비 오는 밤의 마흔 자 12월의 밤입니다. 창밖에서 소리가 나면 대개 바람입니다. 옛사람들은 그 소리를 시로 적었습니다. 비가 오는 밤, 잠이 오지 않는 밤의 시는 한시집 어디에나 있습니다. 1698년 일본 교토에서 찍은 『삼한시귀감(三韓詩龜鑑)』 권상, 오언시를 모은…",
+      "tags": [
+        "오언율시",
+        "인빈",
+        "작가별"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKNqHZ9Deji_ZxtPTNj-6D34bdD_hcDD6Qt-SYDnscgaB5vXl9BztwILgNa3t3woEAglOMeg6YTM-ClsVB4CAM-Ly5mWzgYodPVnIPpdARTFwIE7hHEadB-jHoQdCR-qsEIqxSLVBbG5BKQdLBBMcsq9fsg1nTaod71Tj0Exxquk_eVBpEGWvmlgi9eYHU/s1200/sam2-cover.jpg"
+    },
+    {
+      "blogId": "stone",
+      "blogName": "돌에 새긴 문장",
+      "title": "광배 뒤의 391자 — 719년 감산사 아미타불, 아버지의 유골은 동해에",
+      "link": "https://stone-sentences.blogspot.com/2026/12/gamsansa-719-inscription.html",
+      "published": "2026-12-12T15:40:46.625Z",
+      "summary": "박물관의 두 불상 국립중앙박물관 불교조각실에 서로 마주 보듯 선 두 상이 있습니다. 하나는 미륵보살입상(국보 제81호), 다른 하나는 아미타여래입상(국보 제82호)입니다. 둘 다 경주 감산사(甘山寺) 터에서 나왔습니다. 1915년, 조선총독부가 경주 일대의 고적을 조사…",
+      "tags": [
+        "비문 속 사람",
+        "비석·금석문"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwLk6W-WxzSgpPCoUNDKQCeyTLj8PyFfHD_wCenMY6Hx41Tg8Fy8tcMIm9JREmwG6h7ifam79MLpbFCa1f4Kp4Xy-qYC1oHJrZIaaUN4ZEzfySQ1EUmFIemOCjGuV80tAYNUex81FeoCjLGIp5D4wCNHsMgUCAK9VE_DHZSPkATw8ZwTELbHq8eU1e0KI/s1200/st2-cover.jpg"
+    },
+    {
+      "blogId": "bueok",
+      "blogName": "부엌의 오래된 기록",
+      "title": "봄이 오기 전에 독을 놓는다 — 1809년 『규합총서』의 장 담그는 법",
+      "link": "https://bueok-records.blogspot.com/2026/12/jang-damgeuneun-beop-gyuhapchongseo.html",
+      "published": "2026-12-12T15:37:58.882Z",
+      "summary": "정월의 독 장을 담그는 일은 정월에 있습니다. 그런데 그 준비는 한겨울에 시작됩니다. 메주를 띄워 말리는 일이 겨울이고, 소금을 고르는 일도 겨울입니다. 봄이 오기 전에 독 놓을 자리를 정해야 합니다. 1809년, 빙허각 이씨(憑虛閣 李氏, 1759~1824)가 쓴 『…",
+      "tags": [
+        "고조리서",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUcqIAsSvk87_GqhwTaNX-MjVrJ819UaaApqJeNR0DQhnJoX3ElqiMpflmourT7nnUs-7InlSelfClD5ydabz1bNFhLrZ9QZzobA6xAVahhLzczfx9uaWjgEEVhlcxWdBeM5F52TiW6Pro_v6H2ckTTHkuqLJWKNr6UYlNK8EU0JMQqYZQ6U37IaldmVRf/s1200/bk2-cover.jpg"
+    },
+    {
+      "blogId": "butkkeut",
+      "blogName": "붓끝의 안부",
+      "title": "어머니의 생신 — 1593년 5월 4일, 이순신이 일기에 남긴 한 줄",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/12/nanjung-ilgi-eomeoni-saengsin.html",
+      "published": "2026-12-12T15:35:07.522Z",
+      "summary": "한 줄의 일기 1593년 5월 4일, 전라좌수영의 진해루(鎭海樓)에서 활을 쏘았습니다. 그날 일기는 그 일보다 먼저 다른 것을 적었습니다. 오늘이 어머니의 생신이라는 것이었습니다. 이순신(李舜臣, 1545~1598)의 『난중일기(亂中日記)』에 남은 그날 기록은 세 줄입…",
+      "tags": [
+        "원전읽기",
+        "일기·수필"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf1Xyg55vuG3qOfTVH-bgl8K4wtZfePvcYM2b-hgs-5Yfmqi3_r4UCJDtMXyD57cxcxOuxEDNBnzFrbe1o_Kz9zNZH71QMXmk6vIHjyGxOu976fh-4YUv5I34dMG5ear8iUunxiAREbW3I4JxJBrniT4BUyAOo1vSiBx1YPT-7IYS3pMSIQKC1JtlgtIE/s1200/ab2-cover.jpg"
+    },
+    {
+      "blogId": "hanjeom",
+      "blogName": "한 점의 시선",
+      "title": "구텐베르크보다 78년 앞선 책 — 1377년 청주 흥덕사에서 찍은 직지",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/12/jikji-1377-cheongju.html",
+      "published": "2026-12-12T15:32:14.287Z",
+      "summary": "1972년의 확인 1972년은 유네스코가 정한 세계 도서의 해였습니다. 프랑스 국립도서관이 그해 전시를 열었고, 한국관에도 책 한 권이 나왔습니다. 그 책이 서양에서 처음으로, 금속활자로 찍은 현존 최고의 책으로 확인되었습니다. 1972년 11월 한국일보가 이 사실을…",
+      "tags": [
+        "전시·기록"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqUFit3zTLugNsABccGXCfx1QUVRRIwP4ICeRkG4-0mWBwtw5tZ9aNjYqJLlwwPIt7XM4EiGgm3RDVdusklSChIXj7CLC3IRSOr_k0IUkyQF1vYYFfdE8X6JMSclL40Qth-svvMsV3SDO8o313KiAf5iBa8pJ_n7oTgJ6bAvuERBwl9XrSFKixSQvSEx_v/s1200/hj2-cover.jpg"
+    },
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "아침 일곱 시의 화면이 꺼졌다 — 1973년 12월 3일, 석유파동과 텔레비전",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1973-tv-morning-off.html",
+      "published": "2026-12-12T15:29:40.686Z",
+      "summary": "아침 일곱 시의 화면 1970년대 초까지 텔레비전은 아침에도 켜져 있었습니다. 일곱 시에 방송이 시작되어 열 시 반까지 이어졌습니다. 주부들이 아침상을 물리고 아이들을 학교에 보낸 뒤 켜 두는 화면이었습니다. 1973년 12월 3일, 그 화면이 꺼졌습니다. KBS와 T…",
+      "tags": [
+        "산업·경제",
+        "생활사",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL5YIO6KIVWn94Pxjmn2K9YcpEoozkRxt4HmRye8nBGjgo5jhvltgKsjTJHfZUBoWFEfFE5R6pUcyHkk7rZib4IhnoQ9D60wedtTF6lZspDO3otdU5B4lyy-37ceJeRQSwXjnZpNUiqGka92_8aURXdX_DztlZl8ecSmV-tvg7wrz-wIUc3AGtTd2_RIpn/s1200/jb2-cover.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "비단 한 폭에 백스물두 행 — 1801년, 황사영이 옷 속에 감춘 편지",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/hwang-sayeong-baekseo-1801.html",
+      "published": "2026-12-12T15:22:11.560Z",
+      "summary": "겨울에 죽은 사람 1801년 12월 10일, 서소문 밖에서 한 사람이 처형되었습니다. 나이 스물여섯이었습니다. 이름은 황사영(黃嗣永, 1775~1801)입니다. 그날은 음력으로 11월 5일이었습니다. 그가 죽은 까닭은 편지 한 통이었습니다. 하얀 비단 두 폭에 빽빽하게…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLeFTYyWfum4AOseoRuK_MvlklkC1pSUyED01SENrRE1G-VYBiVIw39wdyWwrWSPwap3Zsm20O26WCYgA_qj9_xVNSfm2PjOSxem1FFAXDGLBB80DQb98OrjdiwZEMhBPQI8tFFsUz2pFJeohenAsaRSPM9NK-EvY8b3dcB0SN-JSuSnnllzj9VxoemM3Y/s1200/sar2-cover.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
