@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T23:16:58.775Z",
-  "totalPosts": 344,
+  "updatedAt": "2026-12-13T00:42:55.522Z",
+  "totalPosts": 353,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,125 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "stone",
+      "blogName": "돌에 새긴 문장",
+      "title": "파도를 물리친 글 — 1661년 삼척 동해비, 허목이 새긴 전서 192자",
+      "link": "https://stone-sentences.blogspot.com/2026/12/samcheok-donghaebi-1661.html",
+      "published": "2026-12-13T00:37:14.026Z",
+      "summary": "강원도 삼척시 정상동, 육향산 정상에 비각 두 채가 서 있습니다. 한 채에는 검은 오석 비가, 다른 한 채에는 조금 작은 비가 들어 있습니다. 앞의 비는 높이 170센티미터, 너비 76센티미터, 두께 23센티미터. 뚜껑돌 없이 윗면을 반듯하게 다듬은 직수형(直首形)이고…",
+      "tags": [
+        "비문 속 사람",
+        "비석·금석문",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcgmg7ARAcSyqZCVv3kL3AoqhTYqi8v4jixjrtqV3690fOOfAKKUQBRNka_ju0ZuhkIVEtbAeVw_W8b5U39TPHPwsUF7K1VHXAXTS4kKAmIHC2DRLm3km-p1e-tMYx7gYS1yZuIImaTQ6_vHIkBNXRVrYJ0ITNyrwFtsfxx2ybjlCajs9Ci1ReqO6Hr0U/s1200/st13-cover.jpg"
+    },
+    {
+      "blogId": "hanjeom",
+      "blogName": "한 점의 시선",
+      "title": "벽 한 장에 삼존과 여섯 나한 — 국보 무위사 극락전 아미타삼존벽화, 1476년",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/12/muwisa-amita-triad-mural-1476.html",
+      "published": "2026-12-13T00:32:10.302Z",
+      "summary": "전라남도 강진군 성전면 월하리, 무위사 극락보전의 불단 뒤에는 벽이 한 장 따로 서 있습니다. 불상이 놓인 자리 뒤로, 그림을 그리기 위해 세운 벽입니다. 그 벽 앞면에 아미타불과 두 보살이 그려져 있습니다. 세로 270센티미터, 가로 210센티미터. 국보 제313호…",
+      "tags": [
+        "회화·서예"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizE06aWLed_Wg8ocaRgz0IIdkGiQDmADyhaoUkkXVqSQdTytATCxok7WoDwnGo0g0_LewUAXgS4p5tUrp4gOQscJf5i-Q5wl8IWC8njbEfsNczHM9SJhhFyuOi2UDSla70w2XMEBcwUaCmLfY-KjROqx9X0qWMRsTcGrQF2Q35tixHuuoau8P08hWae9V9/s1200/hj13-cover.jpg"
+    },
+    {
+      "blogId": "yakbang",
+      "blogName": "약방의 오래된 기록",
+      "title": "다섯 가지 맛이 한 알에 — 『동의보감』 「초부」가 적은 오미자",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-omija.html",
+      "published": "2026-12-13T00:25:58.378Z",
+      "summary": "겨울에 차 한 잔을 우릴 때 창가에 놓아 두는 열매가 있습니다. 붉게 마른 작은 알이 뭉쳐 있고, 씹으면 신맛이 먼저 나서 얼굴이 찡그려집니다. 1613년에 간행된 『동의보감(東醫寶鑑)』 「탕액편(湯液篇)」 권2 초부(草部) 상에 이 열매 조목이 있습니다. 제목 옆에…",
+      "tags": [
+        "본초·약재",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWhmqSKyztDJ6Y6cmFnCOfKbupxzO3tv6njnUT6P_en-OWh2QQqtafNdjFsqTNzGsP42TLqau9EzpP5ARySiU1EE40BLaJ3n2AesqrUoUlUnXRf4KE_YavAwe3RFf6muUCUOY1VbjWAXX2vBu8y6239swpZnmOujeMlcXSbvcbr-ymAJVGKJvrExbdSnk/s1200/yb13-cover.jpg"
+    },
+    {
+      "blogId": "bueok",
+      "blogName": "부엌의 오래된 기록",
+      "title": "낫 없이 두드려 기름에 지져 — 1670년 『음식디미방』의 섭산삼",
+      "link": "https://bueok-records.blogspot.com/2026/12/seopsansam-deodeok-eumsikdimibang.html",
+      "published": "2026-12-13T00:19:11.140Z",
+      "summary": "12월의 산에는 캘 것이 없습니다. 잎이 지고 줄기가 남고, 땅이 얼어 있습니다. 옛 조리서에는 그런 계절에도 꺼낼 수 있는 산나물 요리가 하나 있습니다. 1670년 무렵 장계향이 한글로 쓴 『음식디미방(飮食知味方)』에 ‘섭산삼법(攝山蔘法)’이라는 조목이 있습니다. 조…",
+      "tags": [
+        "고조리서",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuulV6qvy8EYTcrfYGCrvLR2rXqpOoga7GpoULCykAcDD9gk1KSuk3l6E7ZfFkyNjzG-XWLHkrcqPa41hNCO31MO-LHSK9GrFiN1G9d18T5yRly_Tkla_U86-9K5TZXQCZQj06Al96Cm5cv6W9e6eGkpXbVUxT-XyYHSWm_Z1CV9cQWrjmGVwWe-PhGtC/s1200/bk13-cover.jpg"
+    },
+    {
+      "blogId": "butkkeut",
+      "blogName": "붓끝의 안부",
+      "title": "와력과 분양도 장관이라 — 1780년 7월 15일, 박지원이 신광녕에서",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/12/yeolha-ilsin-singwangnyeong.html",
+      "published": "2026-12-13T00:13:37.289Z",
+      "summary": "1780년 음력 7월 15일, 박지원은 새벽에 작은 흑산을 떠나 중안포에서 아침밥을 먹고, 해가 질 무렵 신광녕에 닿았습니다. 『열하일기』의 「일신수필(馹汛隨筆)」은 이날의 기록을 날씨 한 글자로 시작합니다. ‘晴’, 곧 맑음입니다. 秋七月十五日辛卯 晴 與來源及卞太醫觀…",
+      "tags": [
+        "원전읽기",
+        "일기·수필"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2o9fmFv-fNBQ6Imj4oNSyvmz8w8zZ4XnBytd53LI7wp5JRl4Jv2n04A6SAHvMq9EA4ep2Otw0Lf-pcbkY6BQ2wZ_NH6fxogUyTlprMhVQKiB5MzsaXaAANeXkpWAMzOYSg0btnCP7JykQYo620WQjwLbLp582jyUTjVIVnXrYW5apZYXx8PLKXboRtuA/s1200/ab13-cover.jpg"
+    },
+    {
+      "blogId": "jido",
+      "blogName": "지도 위의 이름",
+      "title": "달이 뜨는 산 — 월출산, 아홉 우물과 흔들리는 돌",
+      "link": "https://jido-name.blogspot.com/2026/12/wolchulsan-nine-wells.html",
+      "published": "2026-12-12T23:51:34.203Z",
+      "summary": "아홉 우물과 흔들리는 돌 산꼭대기의 평평한 자리에는 물이 고인 곳이 아홉이라고 적었습니다. 其平處有凹而貯水如盆者九 號九井峯 雖旱不渴 諺傳九龍所在也 독음 기평처유요이저수여분자구, 호구정봉, 수한불갈, 언전구룡소재야 풀이 그 평평한 곳에 움푹 파여 물을 담은 것이 동이 같…",
+      "tags": [
+        "땅이름",
+        "지명유래"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_KsJVVIXsO73iJGQZhcat6Y2S761cDvWOeIPDGDm3wXyU4v4yAk2hZfQZeMrNkliqfV0fDryGqN6ygUzGQABFZXnQovgpc_tG3Zf4uYr73Nv_27Zbz6AtQ2I7kQ6Z08XlyqPrqBqIioVkvWQ9_-SQiDomfQId83382T8LmTIQ1HdcQ_VgpqIjFXQuS8g/s1200/jd13-cover.jpg"
+    },
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "여덟 가지 약속 — 1987년 6월 29일, 노태우의 특별선언",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1987-629-declaration.html",
+      "published": "2026-12-12T23:40:16.961Z",
+      "summary": "여덟 항목이 적힌 원고 — 그날의 기록을 살려 새로 그린 그림. 한 문장이 남긴 것 발표는 여덟 항목 뒤에 한 가지를 더 붙였습니다. 만의 일이라도 위의 제안이 관철되지 아니할 경우, 저는 민정당 대통령후보와 당 대표위원직을 포함한 모든 공직에서 사퇴할 것임을 아울러…",
+      "tags": [
+        "사건·판결",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO25IF3gdgce_Mio1jMoIrS2_czQ9SCBRM_0KGLrclv5VxDoZlTr_7JWnim3lpugBs3DDHZHjCAkHUn2hvJXz3k446VPRMNdzjEXLrQN07-626IF2Yx_xdHz3r2bxhnKqW6MQeuqcJ7v5lHmj8Pj8jwXXmyyC1VqJ4sS7166imFO3v4k7DpErvjFrZ6vN4/s1200/jb13-mid.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "세 길에서 온 군사가 한 명도 없었다 — 1592년 4월 28일, 탄금대",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/tangeumdae-1592.html",
+      "published": "2026-12-12T23:35:10.738Z",
+      "summary": "강을 등진 자리 — 1592년 4월의 장면을 살려 새로 그린 그림. 강을 등지고, 논을 앞에 두고 신립은 군사를 이끌고 충주 읍내에서 오 리 떨어진 탄금대(彈琴臺)에 진을 쳤습니다. 실록은 그 지형을 한 줄로 적습니다. “강을 등지고 진을 쳤으며, 앞에는 논이 많아 실…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsp4yIVlNXNyAxmd2EmIXKZCV2QB_qlWPr3Gm1bj7B-r4lXwblvyC4wUtXjOshu5f6abHOqp0897C-5xWQGezBJQl617cCi-Ul_qeySkX5kd9JIa4HPSbkfuXwvCaYtuR0lPgXigG1BZJUYu_v3OctfUF2jyKDTqdmnQHr7CBEytgEKoN_QUjwiA5P38bY/s1200/sar13-mid.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "잡흥 其一(雜興 其一) — 최유청, 봄풀이 갑자기 푸르러",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/choe-yucheong-japheung-1.html",
+      "published": "2026-12-12T23:29:42.035Z",
+      "summary": "이 아홉 수를 이어 읽으면 이상한 일이 보입니다. 「잡흥」은 첫 수에서 겨우 ‘잊었다’고 말해 놓고, 둘째 수에서는 곧바로 ‘인생 백 년이 바람 앞 등불’이라며 세상을 다시 셈합니다. 셋째 수는 험한 곳에 뿌리내린 계수나무를, 넷째 수는 만물이 제 길을 가는 새벽을,…",
+      "tags": [
+        "오언율시",
+        "작가별",
+        "최유청"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmRAw0xz-Pat4KNZc-vFtWCiIZmq2Fa_JlKIGEs9sRtFPuZVV7XpAgmFhUDlNIOKmIMtOk6iv8LJ_lvBJLIlGnIIjEX7PED9xB4c1ZKrf3cjlf4hoc35fKDcmdQ6ufgjyZY3NCEtg-KzRJaCK59czgVeLGtsdlZFQC00zlhBc0JSHxuYUR1RG2q0boIjkD/s1200/sam13-mid.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
