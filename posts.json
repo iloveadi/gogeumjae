@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T00:42:55.522Z",
-  "totalPosts": 353,
+  "updatedAt": "2026-12-14T00:24:39.229Z",
+  "totalPosts": 362,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,124 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "yakbang",
+      "blogName": "약방의 오래된 기록",
+      "title": "묵은 꿀이 좋다 — 『동의보감』 「충부」가 적은 백밀",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-baengmil-honey.html",
+      "published": "2026-12-14T00:19:02.252Z",
+      "summary": "12월의 부엌에는 꿀단지가 하나 놓입니다. 약방에도 같은 단지가 있습니다. 1613년 허준이 펴낸 『동의보감(東醫寶鑑)』 「탕액편(湯液篇)」 권2에 「충부(蟲部)」가 있습니다. 벌레와 그 집에서 얻는 약재 95종을 모은 부입니다. 그 첫머리에 백밀(白蜜), 곧 흰 꿀이…",
+      "tags": [
+        "본초·약재",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivIWzY4rYcd3Y_scofgmxCp9f8Dgiz2DpdGexazrtqkZoTqJSEwCzF3FuLGyGNvequC5WJqDbJNbHY0YyQ_eGO_gEd-L0YgKrLJZiN8xYJNzCU8xxGuK9lFQKjT0RwdTCjV0tD8T2V3O9j2uC4nNjV8DX2Vg4G7eV4i9gEaoCcVu6b_iAmGbagWjibXz0/s1200/yb-cover.jpg"
+    },
+    {
+      "blogId": "stone",
+      "blogName": "돌에 새긴 문장",
+      "title": "돌탑 속의 금판 — 639년 미륵사 서탑 사리봉안기 193자",
+      "link": "https://stone-sentences.blogspot.com/2026/12/mireuksa-sari-bongangi-639.html",
+      "published": "2026-12-14T00:13:24.806Z",
+      "summary": "2009년 1월 14일, 익산 미륵사지 서탑을 해체해 복원하던 조사단이 탑 1층 심주석의 사리공에서 금판 한 장을 꺼냈습니다. 가로 15.5센티미터, 세로 10.5센티미터, 두께 1.3센티미터쯤 되는 금판이었습니다. 앞면과 뒷면에 글자를 음각하고 그 위에 붉은 칠을 했…",
+      "tags": [
+        "비문 속 사람",
+        "비석·금석문",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo2ndSj1Wm8rScj7BC0-eOrJalowA54LrSWX1hLWmX5QUeo382h9z22WbLuzkoX4DOf8t6gtC3mm5Sb5tSIDV3ffu4XMSHa0v2hosKslZ7fOxey5IMgJXgnRcYIXMPm9qdZvA8HWg7wqMTqPcgGoljz-J3vF7MCzt7NcUPAt8QoDWEPeNTV2zx5DjEzvc/s1200/st-cover.jpg"
+    },
+    {
+      "blogId": "bueok",
+      "blogName": "부엌의 오래된 기록",
+      "title": "다 갖추라는 말이 아니니 — 1670년 『음식디미방』의 잡채",
+      "link": "https://bueok-records.blogspot.com/2026/12/japchae-eumsik.html",
+      "published": "2026-12-14T00:05:38.050Z",
+      "summary": "섣달의 잔칫상에는 잡채가 한 접시 올라갑니다. 오늘의 잡채는 당면이 주인공입니다. 당면을 삶아 참기름과 간장에 버무리고, 채 썬 고기와 채소를 얹고, 계란지단과 잣을 흩뿌립니다. 이름은 350년 전과 같지만 접시 안의 사정은 많이 달라졌습니다. 1670년 무렵 경북 안…",
+      "tags": [
+        "고조리서",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS-V8qyrNv4zkJz9khh4IwYwqRxfzx823TjZV8hNy62nSqW5umj_TAAh25UWag1cPpyPzzrkmq9N4f-bXYeOGA4-opdvpeonr-1yXuMZLPuWZPYnamBatWI8opQIeaQqNImobvVjdF6fE2iRD1qq1CJMPURHPZIpep_1beH22z_ZUOWy0jtiU-2zogJM38/s1200/bk-cover.jpg"
+    },
+    {
+      "blogId": "butkkeut",
+      "blogName": "붓끝의 안부",
+      "title": "세 번 청하여 한 번 본 해 — 1772년 9월 18일, 의유당이 귀경대에서",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/12/uiyudang-dongmyeong-sunrise-1772.html",
+      "published": "2026-12-14T00:01:33.271Z",
+      "summary": "기축년(己丑年) 음력 8월 24일, 한양을 떠난 행렬이 9월 초에 함흥에 닿았습니다. 남편이 함흥 판관으로 부임할 때 따라간 길입니다. 글을 쓴 사람은 의유당(意幽堂)입니다. 당호만 남고 이름은 전하지 않아, 오랫동안 순조 때 함흥 판관 이희찬의 아내 연안 김씨로 소개…",
+      "tags": [
+        "기행·사행",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYKDfyDmnzyQkBQumQcGIrf89IXD3nQi8sOqLsc0s5pdSEZh6Wme7aBVVZ2sSY-YkSEh58-nvwNJgnCqs5aQxJm-V9s0Y0YwMQf_a4dURC9a48cY7Hqgbet0wo6pgJsCH6ycdWjShQfi5wUC0vAzEde8PBimgL6FrbgkleTGF7dSQUt__krL_Cnkjsazs/s1200/cover.jpg"
+    },
+    {
+      "blogId": "jido",
+      "blogName": "지도 위의 이름",
+      "title": "둥근 쇠가 벌판이 되었다 — 철원, 철성과 동주를 거친 이름",
+      "link": "https://jido-name.blogspot.com/2026/12/cheorwon-cheolseong-dongju-names.html",
+      "published": "2026-12-13T23:56:44.550Z",
+      "summary": "지금 철원은 강원도에 있습니다. 그런데 1454년(단종 2)에 완성된 『세종실록지리지(世宗實錄地理志)』는 철원을 경기도 조에 넣었습니다. 조선 초에 철원은 경기 땅이었습니다. 그 항목은 고을의 내력부터 이렇게 시작합니다. ⊙ 鐵原: 都護府, 本高句麗 鐵圓郡, 新羅改爲鐵…",
+      "tags": [
+        "지명유래"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFeB6ZgGAu1LPZrXpDuLdirLyOf6TRgIQCQJrEtzwGkhgBg_rAkz_Kpjd8nWBTyoQDxq55x4611Rjuny9TTw7vMY7Rdn0IOXyFq0riFMDvYSoMm_KDYQO9g4lFO3nfqULXCbGGz19iSd_qzX48k8RbW95Ll6k0ig0h0uZEALXXQ-cWsnFrW5W0P9eGVVA/s1200/cover.jpg"
+    },
+    {
+      "blogId": "hanjeom",
+      "blogName": "한 점의 시선",
+      "title": "기둥 가운데가 불룩한 까닭 — 국보 부석사 무량수전",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/12/busseoksa-muryangsujeon-entasis.html",
+      "published": "2026-12-13T23:52:08.289Z",
+      "summary": "경상북도 영주시 부석면, 봉황산(鳳凰山) 중턱에 절이 하나 있습니다. 부석사(浮石寺)입니다. 절 이름이 된 돌이 무량수전 앞마당에 있습니다. 바위 하나가 땅에 닿은 채 아래쪽이 떠 있습니다. 뜬 돌, 곧 부석(浮石)입니다. 676년(문무왕 16) 의상(義湘)이 왕명을…",
+      "tags": [
+        "금속·조각"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizO3ohQViSk5HT50orQwavrKjJgCdc0raGUZ-EMUzjuNfbtdINTb1C635mmY2958JMwSoKPNPlNS6tVDDIQQZ5Ia-ehLdLyw1QyxrBnHQ5OS2RnNGAywUdYTiGkXBU6gv808vUBFMKKpX_Mwo17sbyX6esiNUHfJYIJMBz8AmM0lnwLri0TcmZgAelX7DT/s1200/cover.jpg"
+    },
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "숫자 93이 세 번 겹친 여름 — 1993년 8월 7일, 대전엑스포",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1993-daejeon-expo.html",
+      "published": "2026-12-13T23:47:58.569Z",
+      "summary": "1993년 8월 7일 아침, 대전 도룡지구의 문이 열렸습니다. 93일 동안 열리는 박람회, 93미터짜리 탑, 그리고 1993년. 숫자 93이 세 번 겹친 여름이었습니다. 그해 대전에는 108개 나라의 관이 섰습니다. 백 년 전 조선이 처음으로 만국박람회에 관을 세웠던…",
+      "tags": [
+        "산업·경제",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjLTC6MP6FxbvHOUf7JgsybXhfV4a-vtQ1mJlmQqxXd_wtlv_ATgSJWbl3zBfQjXgnf5by-RCGlEAiyUJ1nukIKhydJIJjQJxglPbqtCU6WQzhW1p4biTQceU6qb3WHdZcInEd8LZysdYKTKyyuAJBImkSjfs47R5q_9F6K_OiZzUkwSnCCEw_EbzLEwsZ/s1200/cover.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "중군은 끝내 땅에 내리지 않았다 — 1419년 6월 26일, 대마도 니로군",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/1419-taemado-niro.html",
+      "published": "2026-12-13T23:44:14.031Z",
+      "summary": "『세종실록』 권4, 세종 1년 6월 29일 임인일 기사는 세 번째 항목에서 대마도에서 벌어진 하루를 적습니다. 그 기사의 마지막 문장은 이렇습니다. 賊乃退, 中軍竟不下陸 독음 적내퇴, 중군경불하륙 풀이 적이 이에 물러갔고, 중군은 마침내 땅에 내리지 않았다. 이 기사가…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjauZ0Eb7lKzOZBMzmMWPyzcbbp77iPCrVndkOj8AwoUqtUbco1XQatXXA604uMzJZBMxj4g9m0HJvrndrbOwhzJA9JpuEgRkbNOLs_zzcD56POcnC3THgHeADZ1ReRCVmmURVw_8ieClsTr3iCZNJZO01vBlQD-2xDWxWOyjrDZjFfz8jmXWWzlnWECWVZ/s1200/cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "경인중구(庚寅重九) — 김신윤, 칼이 어지러운 삼 같던 중양절",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/kim-sinyun-gyeongin-junggu.html",
+      "published": "2026-12-13T23:39:25.013Z",
+      "summary": "1698년 일본에서 새긴 『삼한시귀감(三韓詩龜鑑)』 권상, p0013의 왼쪽 면 맨 윗줄에는 ‘酒泛黃花’ 네 자가 놓여 있습니다. 그 네 자 옆에 작은 글씨로 편자의 평이 붙어 있고, 바로 아래에 「○鄕貢崔鴻賓 一首」의 「서황룡사우화문」이 이어집니다. 스무 자짜리 시…",
+      "tags": [
+        "김신윤",
+        "오언절구",
+        "작가별"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-CMU70dpXpUBBxKlPh3Kv1qnkOLNOTuaRwbIjOERwOWwCOFjyc8LEzVzO7SsL0i3JT2QVQxM5fxhgSCPH40CWzAUmEcnNPJ0mqf5dn-wDk57QMOlF3SWg1tM3wvPWL0wAknQ1roNIFQ4Daf0HGLkRaB7VaKIB7Mlzvw4B3_VDkay-NZSbML1xOTXpGM0x/s1200/cover.jpg"
+    },
     {
       "blogId": "stone",
       "blogName": "돌에 새긴 문장",
