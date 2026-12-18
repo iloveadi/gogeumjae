@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T00:24:39.229Z",
-  "totalPosts": 362,
+  "updatedAt": "2026-12-18T22:38:13.443Z",
+  "totalPosts": 371,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,124 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "yakbang",
+      "blogName": "약방의 오래된 기록",
+      "title": "뜨거운 재 속에 묻어 즙을 내어 — 『동의보감』 「과부」가 적은 밤",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-gwabu-chestnut.html",
+      "published": "2026-12-18T13:48:51.329Z",
+      "summary": "12월의 길거리에는 군밤 냄새가 납니다. 뜨거운 재 속에 묻어 껍질이 갈라지고, 속살에서 단맛이 올라옵니다. 1613년 허준이 펴낸 『동의보감(東醫寶鑑)』도 밤을 과일로 분류해 두었습니다. 「탕액편(湯液篇)」 권2의 「과부(果部)」는 과일과 그 씨앗 91종을 모은 부입…",
+      "tags": [
+        "본초·약재",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBR1MDQTCE4JDBu_EF9SZrpm166NI61-m8MANe1mHLdMzp96R__06W89LEBC0ysdk4vPTL0xF2cPqOX7qT0VPg9q2hExbQhUtmFLSGPvwI6oLGKYaaxa5gMXyHvRfOItyY9slmq7uRanaxji3aPSAunJfi3ocPxIGs6L3_vFYAK0gV9uvRoECoLhXQOJA/s1200/cover.jpg"
+    },
+    {
+      "blogId": "stone",
+      "blogName": "돌에 새긴 문장",
+      "title": "탑도 명도 남기지 말라 하셨거늘 — 887년 쌍계사 진감선사대공탑비",
+      "link": "https://stone-sentences.blogspot.com/2026/12/ssanggyesa-jingam-stele-887.html",
+      "published": "2026-12-18T13:44:55.409Z",
+      "summary": "경상남도 하동군 화개면의 쌍계사 대웅전 앞에는 높이 363센티미터의 비가 서 있습니다. 국보 제47호 쌍계사 진감선사대공탑비입니다. 돌거북을 깎아 만든 귀부 위에 백대리석 비신을 세웠고, 꼭대기에는 화강암 이수를 얹었습니다. 비신은 높이 202센티미터, 너비 103센티…",
+      "tags": [
+        "비문 속 사람",
+        "비석·금석문",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-zWEEdQ4cQXTI2fXVImUiF27X8Dc-spEFFM9eNuY5EoloE3BYLpBl3U50Wca7aCwrjaPzeyXjekRT_Twz8FMI0d6l-FpuaQvx3Juzwx8mrT9i1iMwN92Zv6HbpdQb3cuAOiS2Mg0bYz26S2jB3aPAs7nkIy0FbAhjESD9V6LcEId1UWW4g_TCP2ccfRc/s1200/cover.jpg"
+    },
+    {
+      "blogId": "bueok",
+      "blogName": "부엌의 오래된 기록",
+      "title": "졸이면 호박빛, 켜면 허연 빛 — 『동의보감』과 『음식디미방』의 겨울 엿",
+      "link": "https://bueok-records.blogspot.com/2026/12/yeot-winter-honey-taffy.html",
+      "published": "2026-12-18T13:39:56.090Z",
+      "summary": "섣달의 부엌에는 단지 하나가 놓입니다. 꿀단지입니다. 그러나 꿀은 귀한 물건이었고, 아이들 입에 단것을 넣어 주려면 곡식으로 단맛을 만들어야 했습니다. 그 단맛이 엿입니다. 찹쌀이나 수수로 죽을 쑤어 엿기름을 섞고, 삭힌 뒤 물을 짜내어 오래 졸입니다. 물이 날아가고…",
+      "tags": [
+        "고조리서",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwTUONWInWxwnDxITJb83gyIARzDVv2hM81Dpyzxpr4ucWlejBdvYOqZKWNHv4rWBHRBa8RuAyz3oBzQ_f_RkNS0miSUTaHBiZQi1AFKnI5HEvXK-oxfJyW_TLkizasJ6R6gGOtiabZErrJAcDnRvv0ozkT7ic5Tq-796oYQwPZ5-CvxXB_b7UI40JMQFz/s1200/cover.jpg"
+    },
+    {
+      "blogId": "butkkeut",
+      "blogName": "붓끝의 안부",
+      "title": "어머님은 밤새 기침하시고 — 1891년 섣달, 하재 지규식의 세문",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/12/hajae-ilgi-1891-seol-dal.html",
+      "published": "2026-12-18T13:35:58.656Z",
+      "summary": "1891년(고종 28)은 신묘년입니다. 그 해 섣달, 경기도 양근 분원에서 구워 낸 그릇을 궁궐과 서울 장터에 대던 사람이 있었습니다. 이름은 지규식(池圭植), 1851년에 태어난 충주 지씨로 사옹원 양근 분원의 공인(貢人)이었습니다. 그가 이 해 정월 초하루부터 19…",
+      "tags": [
+        "원전읽기",
+        "일기·수필"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRm4e-6dhoCqqlKLTWfVKzC5oYia73kutINcl6ajYsjOYpI7uStOVpSej2iwYoHCfVpKAqt4c31-r7ruBu2Sdbo1hrB9HUhEEefDIU0-PV2I8M0Whevvp4JOW2-ALO1N7IVR3UNEQYMTkNCCdrpHwaaOR69Td7eZfiveXIhKImLXG86-wxlAE_YxUH_P0/s1200/cover.jpg"
+    },
+    {
+      "blogId": "jido",
+      "blogName": "지도 위의 이름",
+      "title": "더덜나루가 임진강이 되었다 — 강 위에 겹친 열두 이름",
+      "link": "https://jido-name.blogspot.com/2026/12/imjin-river-names.html",
+      "published": "2026-12-18T13:24:16.118Z",
+      "summary": "『세종실록지리지(世宗實錄地理志)』 148권, 경기 양주도호부의 임진현(臨津縣) 항목은 이렇게 시작합니다. ◎ 臨津縣: 本高句麗 津臨縣, 【一云烏呵忽。】 新羅改今名, 爲開城郡領縣。 독음 임진현: 본고구려 진임현, 【일운 오가홀.】 신라개금명, 위개성군령현. 풀이 임진현은…",
+      "tags": [
+        "나루·물길"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-eZFx3vTNMNh8hjnbr3DtH1-kjR0f_84WGufk0oisTzWif0V3wRXs-6T7ARXxGjstae3RiK6Gh3o5yeDWdXT4sUXtM7L1FhxwDBSymjnh7QwLqtDIRfSZWNvn-n-Z7b1aSWbmvV4XaLH6B7OxseT7jMuk5UcyIPo-RHk3UtuKYeYmnBxWKD3TOwaaWis/s1200/cover.jpg"
+    },
+    {
+      "blogId": "hanjeom",
+      "blogName": "한 점의 시선",
+      "title": "대리석으로 지은 열 층의 집 — 국보 서울 원각사지 십층석탑",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/12/wongaksa-ten-story-pagoda.html",
+      "published": "2026-12-18T13:20:08.227Z",
+      "summary": "서울 종로2가, 탑골공원 안에 회백색의 탑 하나가 서 있습니다. 높이 약 12미터. 열 개의 층을 쌓은 석탑입니다. 국보 제2호, ‘서울 원각사지 십층석탑(圓覺寺址 十層石塔)’입니다. 우리나라 석탑은 대개 화강암으로 만듭니다. 이 탑은 대리석입니다. 조선시대에 남은 석…",
+      "tags": [
+        "금속·조각"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcfjL26yDEV0B07iWKI1mGB1NJdYmSS50luGSixL97aaHAhgflAAcU1gCK2DyB_q2K7yQS0laXWR16uDPz87LF6EIs2E3b6P_tdi367-FBa2WGo5444WvI4o6g2N_zs3FPomjeJEo4Wb6-JyfROEmpviNSODNWBFtTWFHrWSjWgKhJlV-WtoADrBnpmPx6/s1200/cover.jpg"
+    },
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "단교는 이틀 먼저였다 — 1992년 8월 24일, 한·중 수교",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1992-korea-china-normalization.html",
+      "published": "2026-12-18T13:16:18.654Z",
+      "summary": "1992년 8월 22일 동아일보 1면에는 이틀 뒤의 일이 먼저 실렸습니다. “한-중 수교 공식 발표”, 그리고 그 옆에 “타이완, 對韓 단교 선언”. 국교가 맺어지기도 전에 끊겼다는 기사였습니다. 한국과 중국은 8월 24일 베이징에서 국교를 수립했습니다. 넉 달 만에…",
+      "tags": [
+        "사건·판결",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixnBCcTh3PB-EVJcjo8WSCxlg2dJKYO6tiq6CeYsxOGRNBNkbSrqyYv3ECiDeIlMTWUljtaJbDdduGhKoSXjLWve0M-m-O13hBwHc3U8LBPY58jxTfswqiqIy2lw0oaLkyMnsZ9YzEfks2aJxPCvKOXHJb2bkwXcrocppzqQnAU4tIKY78cKEuTZIPZqJq/s1200/cover.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "둘째 아들은 장자가 되는가 — 1659년, 효종의 상복을 둘러싼 예송",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/gihae-yesong-1659.html",
+      "published": "2026-12-18T13:12:06.476Z",
+      "summary": "1659년(효종 10) 5월 5일, 예조 판서 윤강(尹絳)이 왕세자에게 글을 올렸습니다. 이튿날이었다면 그 왕세자가 새 임금이 되었을 자리입니다. 그 전날인 5월 4일, 효종이 창덕궁 대조전(大造殿)에서 숨을 거두었습니다. 예조가 올린 것은 상복에 관한 물음이었습니다.…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhj4KqwDgPnZYCygeOuz3e979l430FlqTBiucA2A1sLyCFpAkLIt6ogAkV6XLuoiqaJTorU12AYft-vWR4jrZGoEB_HpCt-Sv4ASp-1G2O_Gy1ffD52BAg3OA0DD8ybE-6E5sQ6T-hTnHSEuTOTHClbuq1t2YiRtWqbF1Fw_gg4x3M5C0yo08yzrjnvFyoT/s1200/cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "중유복흥사(重遊福興寺) — 오학린, 학은 새끼를 늘고 소나무는 가지가 늙었다",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/o-hakrin-jungyu-bokheungsa.html",
+      "published": "2026-12-18T13:02:49.269Z",
+      "summary": "1698년 일본에서 새긴 『삼한시귀감(三韓詩龜鑑)』 권상, p0009 오른쪽 면의 맨 윗줄에는 「○學士吳麟 一首」이라는 표시가 놓여 있습니다. 학사(學士) 오린의 시 한 수라는 뜻입니다. 그 옆에 「重遊福興寺」라는 제목이 붙고, 다섯 글자 여덟 구, 마흔 자가 이어집니…",
+      "tags": [
+        "오언율시",
+        "오학린",
+        "작가별"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr1kvIPcBBtVgX2U6XZyc4HWwRYCbhXpLAY63rsbZNjG2QosXZKJeAAK3J5EErtj7n3RzAr7KVtMfVWDjZ1uLytrpOInDBrWMizln6xmg6umiunI9aY5-aQuTppRoHVDmBNmoU8axMzH4ItUJHGOjB5UI2SkE_iQs6_ZnuP_VHGwSim0pP1cU6NEOGKVvh/s1200/cover.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
