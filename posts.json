@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T22:38:13.443Z",
-  "totalPosts": 371,
+  "updatedAt": "2026-12-27T22:46:25.374Z",
+  "totalPosts": 374,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,47 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "소수점 아래는 사람이 아니다 — 1954년 11월 29일, 사사오입 개헌",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1954-sasaoip-constitutional-amendment.html",
+      "published": "2026-12-27T15:30:48.252Z",
+      "summary": "1954년 11월 27일 오후 4시 20분, 국회 본회의장에서 헌법 개정안 투표가 시작됐습니다. 그해 5월 20일 제3대 국회의원 선거에서 과반을 차지한 자유당은 대통령의 중임 제한을 없애는 개헌안을 밀어붙이고 있었습니다. 개표 결과는 재적 203명 가운데 찬성 135…",
+      "tags": [
+        "사건·판결",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhggtwzl_hTiILJVxKuOknNejZwoxfOCQmlXUD0UUoDBd-te2Ss9EZnfcXSniHewHwC6lMYPoMYl9S_kuLjszdGxA13J2_W1m6E3aNy1sMduaqekZsbq9fLT-tQcc0_Poe5QOqBoGBTyy0XvepaxlPtH8U3f2n3wPidAfSzMoUANgGjdI3-3bZoEue5DEfF/s1200/cover.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "세 치 일곱 푼의 나무패 — 1413년 9월 1일, 호패법",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/hopae-1413.html",
+      "published": "2026-12-27T15:24:28.654Z",
+      "summary": "1413년(태종 13) 8월 21일, 전 인녕부 사윤(仁寧府司尹) 황자후(黃子厚)가 임금에게 글을 올렸습니다. 재인(才人)과 화척(禾尺) 같은 천민 무리에게 유이(流移)를 금해도 호패(號牌)가 없어서 이사가 무상하고 농사를 짓지 않는다는 말이었습니다. 國家雖令才人禾尺之…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibpD_y5dHxCCae_NL0EDiGHoWs3fIIiaYhhh8fvCkPkrEbSmxCJkeVUTHJOyjjkord2RGGI8w-Lw3TaRRGrU4lqD2TSfSgFpCrk8uS5AbfQHo941HG_JBDi_Bjr__RY2xg_XgrDO6FD7fS05HPPwolTHiOU7bRPvL4HnnE8exKnltfi9qftCEEHXur-xzp/s1200/cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "송추옥섬쇄사해인사(送秋玉蟾曬史海印寺) — 홍간, 스물세 임금의 실록을 말리러",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/hong-gan-song-chuokseom-saesa-haeinsa.html",
+      "published": "2026-12-27T15:17:04.305Z",
+      "summary": "1698년 일본에서 새긴 『삼한시귀감(三韓詩龜鑑)』 권하 p0067 왼쪽 면에 「送秋玉蟾曬史海印寺」라는 제목이 놓여 있습니다. ‘가을에 옥섬이 해인사에서 사서(史書)를 말리러 감을 보내며’라는 뜻입니다. 바로 앞에는 홍간(洪侃, ?~1304)의 「금상서소축산수도」가 있…",
+      "tags": [
+        "작가별",
+        "칠언고시",
+        "홍간"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTQDu2Zyo4bHs8zkY1mIBQ6JlWSKN-aA8thEA5lEbDZ_gr9N9dDHXcGSl9g3t5bLT7Cad2jlnIQB6hGXnIpdSAaEWsQmluBwJj4fbuYUfVw4TfN6vBmVKWFy2-_E_O2LQHby7u25VnBfuhKI8bT4ioQsRrc32v844N21neSQyFrVCt5ieBBUwajWzLgvq_/s1200/cover.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
