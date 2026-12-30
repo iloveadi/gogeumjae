@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T02:09:06.705Z",
-  "totalPosts": 380,
+  "updatedAt": "2026-12-30T00:05:45.809Z",
+  "totalPosts": 383,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,47 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "baengnyeon",
+      "blogName": "종이 위의 백년",
+      "title": "민간인 사망 94명 — 1960년 4월 21일, 호외에 실린 이름들",
+      "link": "https://baengnyeon.blogspot.com/2026/12/1960-april-19-extra-edition.html",
+      "published": "2026-12-29T23:48:57.565Z",
+      "summary": "1960년 4월 19일 아침, 조간신문을 펼쳐 본 학생들은 수업에 들어가지 못했습니다. 1면에는 전날 고려대 학생들의 시위가 깡패에게 습격당했다는 기사가 실려 있었고, 깡패에게 맞아 죽은 학생이 있는 것 같다는 미확인 보도까지 있었다고 합니다. 그 신문을 본 학생들이…",
+      "tags": [
+        "사건·판결",
+        "신문읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_q78hor0fwoUiwyMuOxIHxtPWpSIlQy3Q05ZIttRKsAyled3MRF_VC0IlIL71GooS4OXMpm1QzChIAZN0QxmPIxuxgwpa132NEUp3mt7O5G1qB7g9b9gC5Ruz5NkHAMhjznQQdlfJwhlQ79-ut8q9ZSk4yxUpeHM33EZ4UFH_9E344F88YLlXHgtZwHLC/s1200/cover.jpg"
+    },
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "사십칠 곳만 남기고 — 1871년 3월 20일, 서원의 현판을 떼라",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/12/seowon-abolition-1871.html",
+      "published": "2026-12-29T23:42:02.651Z",
+      "summary": "1871년(고종 8) 3월 20일, 예조(禮曹)가 별단(別單) 하나를 임금에게 올렸습니다. 서원의 제사를 거두고 현판을 떼어 낸다는 것이었습니다. 사흘 전 예조 판서 조병창(趙秉昌)이 대원군(大院君) 앞에 나아가 물어 정한 대로였습니다. “성묘의 동서무에 배향된 제현과…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXYlthZBzM4x9mQLG3VXTs4PZkEPpRpR03RNcxTxJiQcpZB6wp_PVTtZCeZBHU9MCkLnNk2tXiSxIL5cP9JCJlhkWXjNpWe8wM7Ajpd_0NLBi5HfOTWOA-30TyK-rji9VrLEyMhKsIUlT1BkJTPCxnrJ7DlCYNt_lP_aMei9fn2E60EMcyxdtc6JksRpbK/s1200/cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "춘효우서(春曉偶書) — 최치원, 유령의 아내가 미웠던 봄 아침",
+      "link": "https://samhansigwigam.blogspot.com/2026/12/choe-chiwon-chunhyo-useo.html",
+      "published": "2026-12-29T23:34:37.178Z",
+      "summary": "1698년 일본에서 새긴 『삼한시귀감(三韓詩龜鑑)』 권중 p0030 왼쪽 면에 「春曉偶書」라는 제목이 놓여 있습니다. ‘봄 아침에 우연히 쓰다’라는 뜻입니다. 앞에는 「送進士吳巒歸江南」이 있고, 바로 뒤에는 「暮春卽事和顧雲友使」가 이어집니다. 둘 다 최치원(崔致遠)의…",
+      "tags": [
+        "작가별",
+        "최치원",
+        "칠언율시"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe522qqG0XEqgTKHd3_NGI0_Xt1pK2FX5kpbpTdy6aADYdPYdT8Il6G6Djl1_kodGizaqunZKJxI-yJ7KN4xoSWSNJz2CnPy1465GxnQFi1WWKvIgKL6MbhMQMxIWmImtC1FG5cM_cy8xTEdIcvXU8Gy8Z50RPsi2SRixy4rgNCAZd8HytY0nPCHiq_elh/s1200/cover.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
