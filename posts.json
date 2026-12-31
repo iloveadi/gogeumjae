@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T00:05:45.809Z",
-  "totalPosts": 383,
+  "updatedAt": "2026-12-31T00:19:19.333Z",
+  "totalPosts": 386,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,44 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "butkkeut",
+      "blogName": "붓끝의 안부",
+      "title": "긴 행랑은 기차였다 — 1876년 5월 7일, 김기수가 요코하마에서 신바시까지",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/12/ildonggiyu-train-1876.html",
+      "published": "2026-12-30T23:52:36.896Z",
+      "summary": "1876년(고종 13) 음력 5월 7일, 양력으로는 5월 29일. 일본 요코하마의 철도 정거장에 조선 사신 일행이 닿았습니다. 부산포를 떠난 지 여드레 만이었습니다. 정오에 기차를 타고 오후 세 시 무렵 도쿄의 연료관(延遼館)에 들어갔습니다. 이날 처음 기차를 탄 사람…",
+      "tags": [
+        "기행·사행",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL1yS_kyVuaX4k31AFtxtWk8E0XeGmXvQMVr6hXBZQ37Iyf3WNMa-cHegHxoxGwtvsUaRfxOhTk2YGnGoxUlKomzh-2C7Uv45hUmIYLGj_zrdTQ81EeKTUhkdL8X83nBBRCjOL0HyfmkZg95Ya5KnFIsRIWr26vkYG1uw5awTdO5skWkz12FLHmFEHbzM/s1200/cover.jpg"
+    },
+    {
+      "blogId": "jido",
+      "blogName": "지도 위의 이름",
+      "title": "진주라 천릿길 — 거열에서 진주까지, 다섯 이름을 지난 고을",
+      "link": "https://jido-name.blogspot.com/2026/12/jinju-geoyeol-cheongju-gangju-jinyang.html",
+      "published": "2026-12-30T23:45:03.720Z",
+      "summary": "경상남도 진주. 도읍 한가운데로 남강(南江)이 흘러 시가지를 북과 남으로 나누고, 강 비탈 절벽 위에 누각 하나가 서 있습니다. 진주 촉석루(矗石樓)입니다. 조선시대 사람들은 이 고을을 두고 ‘진주라 천릿길’이라 불렀습니다. 서울에서 천 리 가까이 되는 먼 고을이라는…",
+      "tags": [
+        "나루·물길",
+        "지명유래"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju6Q-blyiIWXLRBJJUAqrOmVvV0gfgWXXwsJ8mGhifHhejvs32mcqaZbjkVswKaJVCfaISbQaxPIk_GtvgukNXIRUUppjyNcjVmLuLIbZNLp1e8OCRKX96DRKS0FlEeDV72R-B14Ebq_SFRYRLUtjf9FtusKdY4FW8bRx2SZ6spmkVcTOFQx7bbhnqpS0/s1200/cover.jpg"
+    },
+    {
+      "blogId": "hanjeom",
+      "blogName": "한 점의 시선",
+      "title": "불에 탄 경판을 다시 새기다 — 국보 합천 해인사 대장경판, 81,258판",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/12/haeinsa-tripitaka-81258.html",
+      "published": "2026-12-30T23:37:54.701Z",
+      "summary": "경상남도 합천군 가야산 중턱, 해인사 대적광전 뒤편의 높은 축대 위에 긴 건물 두 채가 나란히 서 있습니다. 국보 제52호 합천 해인사 장경판전(陜川 海印寺 藏經板殿)입니다. 그 안의 나무 시렁에는 국보 제32호 합천 해인사 대장경판(陝川 海印寺 大藏經板) 81,258…",
+      "tags": [
+        "전시·기록"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC87F7d6V_NRvD6UEpATplPmT7wNc7bPYZPibqdB8D-KsConz2dkdkIqPJkMfOMtXJva-JFexLZ_g5qJjY7oedMv9_6jJlvnyptGI0M4kY6wOQXvKnhHBvrDStE_yZvgxO595ABRCrjxZGdfdFAG0emhxibk5_X4jRau5T9-a8-Er7VjPpusUoIX7tUgXF/s1200/cover.jpg"
+    },
     {
       "blogId": "baengnyeon",
       "blogName": "종이 위의 백년",
