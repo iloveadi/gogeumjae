@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T00:19:19.333Z",
-  "totalPosts": 386,
+  "updatedAt": "2026-12-31T23:58:39.448Z",
+  "totalPosts": 389,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,46 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "yakbang",
+      "blogName": "약방의 오래된 기록",
+      "title": "가시 사이의 다섯 잎 — 『동의보감』 「목부」가 적은 오가피",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-ogapi-five-leaves.html",
+      "published": "2026-12-31T23:10:00.000Z",
+      "summary": "잎이 다 진 겨울 산기슭에 가지만 남은 키 작은 나무들이 서 있습니다. 가지 사이에 가시가 있고, 봄이면 그 끝에 잎이 다섯 장씩 모여 납니다. 가을에는 검은 열매가 달립니다. 오늘은 그 나무의 껍질을 적어 둔 옛 의서의 조목을 읽습니다. 1613년 간행된 『동의보감(…",
+      "tags": [
+        "본초·약재",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEtwRYZx3WF9S7eY8XVT_HErPFHWnFHGwQb804a-FaMRZ8I0nROvwArzK_Adj857sGghzQmZqzTmmgGKlvTvm_mVrvTHEExhRpG9Zv1VzW9c4q-zji4WA666hw9BJyc31YwD0_3poOYom3ex2OEwbI3-U9n2Qc-cFU8KBmE8E_b7EabdTCtDo2kOx7ZzM/s1200/cover.jpg"
+    },
+    {
+      "blogId": "stone",
+      "blogName": "돌에 새긴 문장",
+      "title": "한 조각 널빤지로 바다를 건너 — 보령 성주사지 낭혜화상 백월보광탑비",
+      "link": "https://stone-sentences.blogspot.com/2026/12/seongjusa-baekwolbogwang-stele.html",
+      "published": "2026-12-31T23:05:00.000Z",
+      "summary": "충청남도 보령시 성주면. 성주산 기슭에 절터 하나가 남았습니다. 건물은 사라지고 돌탑 몇 기와 큰 비 한 기가 그 자리를 지킵니다. 보령 성주사지 대낭혜화상탑비(保寧 聖住寺址 大朗慧和尙塔碑)입니다. 탑 이름을 따 ‘백월보광탑비(白月葆光塔碑)’라고도 부릅니다. 거북 모양…",
+      "tags": [
+        "비문 속 사람",
+        "비석·금석문",
+        "원전읽기"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_J32hw14sF8aszF3M25DEc_9XqRnb3cJ-9n6-QgXWVlo_EVTBQmsqpQxhLTFvF6CWSf28sYA5CSHaEXyepNiz8VhTZHcoSJHVWHQEORx6ArF6O1oqCBPSD7TPkNcq-ymlJjmN2kz0EI70UkQEm-vfm3tXpr9QDhC9aWoq5n1n7ZQz3cp9Rw1rMPJBpLM/s1200/cover.jpg"
+    },
+    {
+      "blogId": "bueok",
+      "blogName": "부엌의 오래된 기록",
+      "title": "나이 수만큼 떡을 나누다 — 1849년 『동국세시기』 이월 초하루의 송편",
+      "link": "https://bueok-records.blogspot.com/2026/12/dongguk-sesigi-songpyeon-1849.html",
+      "published": "2026-12-31T23:00:00.000Z",
+      "summary": "한 해의 첫 보름이 지나면, 마당에 세워 두었던 볏가릿대를 거둡니다. 대나무나 장대 끝에 볏단을 얹어 한 해 농사를 빌던 기둥입니다. 그 볏가릿대를 내려 거기 남아 있던 곡식으로 떡을 빚는 날이 있습니다. 1849년(헌종 15) 홍석모(洪錫謨)가 쓴 『동국세시기(東國歲…",
+      "tags": [
+        "원전읽기",
+        "절기음식"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ9qzaEuoAAiBglfKqwuxW7faI898_F0rzJ20f5mB9QY8XNwzw5Zc1NYt2qYMEn7tPGgLPTgL8TZ1fXTuKA1vhMTVsVuNhhlRPQO67xuOQd3ad12noAAMwiQNKsX9T29vl_c0jdUUr6sQnDDcq0d2duzVyp8hgIUz7wbdlnzW6D9a3vZqZofURW5kQKl8r/s1200/cover.jpg"
+    },
     {
       "blogId": "butkkeut",
       "blogName": "붓끝의 안부",
