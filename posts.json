@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:58:39.448Z",
-  "totalPosts": 389,
+  "updatedAt": "2027-01-02T00:28:21.409Z",
+  "totalPosts": 391,
   "blogs": [
     {
       "id": "hanjeom",
@@ -67,6 +67,34 @@
     }
   ],
   "posts": [
+    {
+      "blogId": "saryo",
+      "blogName": "사료의 뒤편",
+      "title": "담장 밖에 불이 났다 — 1884년 12월 4일, 갑신정변의 사흘",
+      "link": "https://saryo-dwipyeon.blogspot.com/2027/01/gapsin-coup-1884.html",
+      "published": "2027-01-02T00:05:15.227Z",
+      "summary": "1884년 12월 4일(음력 10월 17일) 저녁, 서울 견평방(堅平坊)에 새로 지은 우정국(郵政局) 청사에서 낙성식 연회가 열렸습니다. 지금의 종로구 견지동, 조계사 옆 자리입니다. 오후 7시부터 초청객이 모이기 시작해 모두 열여덟 명이 참석했습니다. 우정국 총판(總…",
+      "tags": [
+        "사건",
+        "사료읽기",
+        "조선"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-awc9S_W2evOEbD82wdl3wzTd7nqEsXPRwLO3AI_xzE4W7EWY2c-sGXhC2aoNqruPUdi50CTaG-ABV57-LElEJu3omdKam1Zx28JZfUueuhev7-1s6aVD5NceCxC1aADij_1yBnlt61MHsAZ2tS8pwE0RKX4hBsXRwaRxATIwUrTmSUHcZLeBkMLrWUDA/s1200/cover.jpg"
+    },
+    {
+      "blogId": "samhan",
+      "blogName": "삼한시귀감 선독",
+      "title": "추일서회(秋日書懷) — 진화, 해진 털옷 입고 가을을 탄다",
+      "link": "https://samhansigwigam.blogspot.com/2027/01/jin-hwa-chuil-seohoe.html",
+      "published": "2027-01-01T23:42:07.961Z",
+      "summary": "1698년 일본에서 새긴 『삼한시귀감(三韓詩龜鑑)』 권상 p0028 오른쪽 면 첫머리에 「秋日書懷」라는 제목이 놓여 있습니다. ‘가을날에 회포를 적다’라는 뜻입니다. 바로 앞 장 p0027 왼쪽 면 끝에는 「司諫陳澕 一首」라 적혀 있습니다. 사간 진화(陳澕)의 시 한…",
+      "tags": [
+        "오언율시",
+        "작가별",
+        "진화"
+      ],
+      "thumb": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiCXVnb44MUInb6EPf_ZMGP3Bz5h0nNl_4phyIQD72sIJXKjXH17UDwFXKH9KrvG71rlhGP27q3Wd65Xi6elEMFkOSboFQOWUuCwoPxfLCDQPVp7je4_PAfc534yB1FYbs_Mu2Bdn72PyIz8IW6F38oUIgNXAe6wr1OFZZc_Qsj3COHJFseDe9mJ7gbqef/s1200/cover.jpg"
+    },
     {
       "blogId": "yakbang",
       "blogName": "약방의 오래된 기록",
